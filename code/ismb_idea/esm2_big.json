@@ -1,0 +1,26 @@
+{
+  "CAPSD_AAV2S_Sinai_2021_library_indels": {
+    "rho": 0.06383325406591121,
+    "n": 1200,
+    "n_total": 24908,
+    "sampled": true
+  },
+  "CAPSD_AAV2S_Sinai_2021_designed_indels": {
+    "rho": 0.4811408052889986,
+    "n": 1200,
+    "n_total": 225998,
+    "sampled": true
+  },
+  "HIS7_YEAST_Pokusaeva_2019_indels": {
+    "rho": 0.5645018892578141,
+    "n": 6102,
+    "n_total": 6102,
+    "sampled": false
+  },
+  "KCNJ2_MOUSE_Macdonald_2022_indels": {
+    "rho": 0.4495703378104803,
+    "n": 10501,
+    "n_total": 10501,
+    "sampled": false
+  }
+}

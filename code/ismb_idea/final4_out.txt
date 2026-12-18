@@ -1,0 +1,21 @@
+=== A. bootstrap CI: rank corr(official, position) vs (official, edit) ===
+  rank corr(official, position): point 0.817  95% CI [0.269, 0.887]
+  rank corr(official, edit):     point 0.534  95% CI [0.062, 0.674]
+  difference (pos - edit):   median 0.254  95% CI [-0.097, 0.588]  frac>0: 0.930
+
+=== B. PoET advantage split: position vs edit ===
+  PoET position 0.603 vs field median 0.449  -> +0.153
+  PoET edit     0.138 vs field median 0.225  -> -0.087
+
+=== C. final method table with paired tests (official protocol) ===
+  PoET (published #1)      0.5169
+  24-model ensemble        0.5230
+  ENS + struct pos         0.5560
+  ENS + position field     0.5601
+
+  paired vs PoET:
+    24-model ensemble        +0.0275  p=0.0923  wins 40/66
+    ENS + struct pos         +0.0990  p=1.08e-06  wins 50/66
+    ENS + position field     +0.0898  p=5.23e-07  wins 54/66
+
+saved FINAL_INFER.json

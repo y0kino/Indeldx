@@ -1,0 +1,21 @@
+{
+  "poet_excluded_from_everything": true,
+  "n_models": 23,
+  "nested_loo_official": 0.5483194254610086,
+  "choices": {
+    "('none', 'pos', 0.4)": 66
+  },
+  "fixed_refs": {
+    "ENSpos+STpos only b.0": 0.4817573766815194,
+    "ENSpos+STpos only b.2": 0.5443508121008197,
+    "ENSpos+STpos only b.4": 0.5483194254610086,
+    "ENSpos+STpos+ProgenM b.2": 0.5438727674009253,
+    "ENSpos+STpos+ProgenM b.4": 0.5483986202906951,
+    "ENSpos+STpos+RITAl b.2": 0.5356109103946749
+  },
+  "poet_external_official": 0.5168962366343376,
+  "delta_vs_poet_median": 0.09902788262581586,
+  "p_vs_poet": 4.861623960897116e-06,
+  "wins": 46,
+  "n": 66
+}

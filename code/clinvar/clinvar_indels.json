@@ -1,0 +1,4666 @@
+[
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "F508del",
+  "pos_start": 508,
+  "pos_end": 508,
+  "title": "NM_000492.4(CFTR):c.1522_1524del (p.Phe508del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 850,
+  "pos_end": 852,
+  "title": "NM_000492.4(CFTR):c.2547_2555del (p.Leu850_Tyr852del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1450,
+  "pos_end": 1481,
+  "title": "NM_000492.4(CFTR):c.4345_*486delinsTTG (p.Phe1450_Ter1481del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1001,
+  "pos_end": 1005,
+  "title": "NM_000492.4(CFTR):c.3000_3014del (p.Val1001_Ile1005del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 498,
+  "pos_end": 502,
+  "title": "NM_000492.4(CFTR):c.1493_1507del (p.Met498_Ile502del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1004,
+  "pos_end": 1006,
+  "title": "NM_000492.4(CFTR):c.3011_3019del (p.Ala1004_Ala1006del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 138,
+  "pos_end": 138,
+  "title": "NM_000492.4(CFTR):c.413_415dup (p.Leu138dup)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "M1140del",
+  "pos_start": 1140,
+  "pos_end": 1140,
+  "title": "NM_000492.4(CFTR):c.3419_3421del (p.Met1140del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1022,
+  "pos_end": 1039,
+  "title": "NM_000492.4(CFTR):c.3064_3117del (p.Val1022_Gln1039del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 607,
+  "pos_end": 634,
+  "title": "NM_000492.4(CFTR):c.1820_1903del (p.Met607_Gln634del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 34,
+  "pos_end": 39,
+  "title": "NM_000492.4(CFTR):c.100_117del (p.Leu34_Gln39del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 337,
+  "pos_end": 340,
+  "title": "NM_000492.4(CFTR):c.1008_1019dup (p.Phe337_Ile340dup)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "F312del",
+  "pos_start": 312,
+  "pos_end": 312,
+  "title": "NM_000492.4(CFTR):c.929TCT[2] (p.Phe312del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1023,
+  "pos_end": 1024,
+  "title": "NM_000492.4(CFTR):c.3067_3072del (p.Ile1023_Val1024del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 127,
+  "pos_end": 127,
+  "title": "NM_000492.4(CFTR):c.380_382dup (p.Leu127dup)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 155,
+  "pos_end": 160,
+  "title": "NM_000492.4(CFTR):c.459_476del (p.Ala155_Ile160del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "I507del",
+  "pos_start": 507,
+  "pos_end": 507,
+  "title": "NM_000492.4(CFTR):c.1516ATC[1] (p.Ile507del)"
+ },
+ {
+  "gene": "CFTR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 508,
+  "pos_end": 508,
+  "title": "NM_000492.3(CFTR):c.1521_1523del (p.Phe508del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 192,
+  "pos_end": 194,
+  "title": "NM_000546.6(TP53):c.574_582del (p.Gln192_Leu194del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 192,
+  "pos_end": 193,
+  "title": "NM_000546.6(TP53):c.575_580del (p.Gln192_His193del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 194,
+  "pos_end": 195,
+  "title": "NM_000546.6(TP53):c.581_586del (p.Leu194_Ile195del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 146,
+  "pos_end": 152,
+  "title": "NM_000546.6(TP53):c.436_456del (p.Trp146_Pro152del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 268,
+  "pos_end": 273,
+  "title": "NM_000546.6(TP53):c.801_818del (p.Asn268_Arg273del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "Y102del, Y195del, Y234del, Y75del",
+  "pos_start": 234,
+  "pos_end": 234,
+  "title": "NM_000546.6(TP53):c.700_702del (p.Tyr234del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 106,
+  "pos_end": 112,
+  "title": "NM_000546.6(TP53):c.316_336del (p.Ser106_Gly112del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 205,
+  "pos_end": 206,
+  "title": "NM_000546.6(TP53):c.613_618del (p.Tyr205_Leu206del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 109,
+  "pos_end": 110,
+  "title": "NM_000546.6(TP53):c.325_330del (p.Phe109_Arg110del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 189,
+  "pos_end": 194,
+  "title": "NM_000546.6(TP53):c.564_581del (p.Ala189_Leu194del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 141,
+  "pos_end": 144,
+  "title": "NM_000546.6(TP53):c.422_433del (p.Cys141_Gln144del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 157,
+  "pos_end": 158,
+  "title": "NM_000546.6(TP53):c.470_475del (p.Val157_Arg158del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "L133del, L106del, L265del, L226del",
+  "pos_start": 265,
+  "pos_end": 265,
+  "title": "NM_000546.6(TP53):c.792_794del (p.Leu265del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 213,
+  "pos_end": 220,
+  "title": "NM_000546.6(TP53):c.637_660del (p.Arg213_Tyr220del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 306,
+  "pos_end": 307,
+  "title": "NM_000546.6(TP53):c.905_917dup (p.Arg306_Ala307insGluHisTer)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 243,
+  "pos_end": 246,
+  "title": "NM_000546.6(TP53):c.728_739del (p.Met243_Met246del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 254,
+  "pos_end": 256,
+  "title": "NM_000546.6(TP53):c.759_767del (p.Ile254_Thr256del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 177,
+  "pos_end": 181,
+  "title": "NM_000546.6(TP53):c.529_543del (p.Pro177_Arg181del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "Y104del, Y77del, Y197del, Y236del",
+  "pos_start": 236,
+  "pos_end": 236,
+  "title": "NM_000546.6(TP53):c.706_708del (p.Tyr236del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "H140del, H179del, H20del, H47del",
+  "pos_start": 179,
+  "pos_end": 179,
+  "title": "NM_000546.6(TP53):c.531CCA[1] (p.His179del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 109,
+  "pos_end": 110,
+  "title": "NM_000546.6(TP53):c.322_327dup (p.Phe109_Arg110insGlyPhe)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 237,
+  "pos_end": 239,
+  "title": "NM_000546.6(TP53):c.710_718del (p.Met237_Asn239del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "S109del, S202del, S241del, S82del",
+  "pos_start": 241,
+  "pos_end": 241,
+  "title": "NM_000546.6(TP53):c.722_724del (p.Ser241del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 250,
+  "pos_end": 251,
+  "title": "NM_000546.6(TP53):c.743_744insCCGCCCATGAACCTCCGGCATGAACCG (p.Pro250_Ile251insTerArgPro)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 336,
+  "pos_end": 337,
+  "title": "NM_000546.6(TP53):c.1005_1010del (p.Glu336_Arg337del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 122,
+  "pos_end": 125,
+  "title": "NM_000546.6(TP53):c.363_374del (p.Val122_Thr125del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 113,
+  "pos_end": 117,
+  "title": "NM_000546.6(TP53):c.336_350del (p.Phe113_Gly117del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 156,
+  "pos_end": 158,
+  "title": "NM_000546.6(TP53):c.466_474del (p.Arg156_Arg158del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 218,
+  "pos_end": 221,
+  "title": "NM_000546.6(TP53):c.652_663del (p.Val218_Glu221del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "R148del, R280del, R121del, R241del",
+  "pos_start": 280,
+  "pos_end": 280,
+  "title": "NM_000546.6(TP53):c.838_840del (p.Arg280del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 141,
+  "pos_end": 144,
+  "title": "NM_000546.6(TP53):c.420_431del (p.Cys141_Gln144del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "M1del",
+  "pos_start": 1,
+  "pos_end": 1,
+  "title": "NM_000546.6(TP53):c.464_478del (p.Thr155_Ala159del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 247,
+  "pos_end": 248,
+  "title": "NM_000546.6(TP53):c.740_745del (p.Asn247_Arg248del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 230,
+  "pos_end": 233,
+  "title": "NM_000546.6(TP53):c.688_699del (p.Thr230_His233del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 179,
+  "pos_end": 183,
+  "title": "NM_000546.6(TP53):c.535_549del (p.His179_Ser183del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 276,
+  "pos_end": 284,
+  "title": "NM_000546.6(TP53):c.827_853del (p.Ala276_Thr284del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 170,
+  "pos_end": 173,
+  "title": "NM_000546.6(TP53):c.509_520del (p.Thr170_Val173del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 246,
+  "pos_end": 248,
+  "title": "NM_000546.6(TP53):c.737_745del (p.Met246_Arg248del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 230,
+  "pos_end": 232,
+  "title": "NM_000546.6(TP53):c.687_695del (p.Thr230_Ile232del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 105,
+  "pos_end": 120,
+  "title": "NM_000546.6(TP53):c.313_360dup (p.Gly105_Lys120dup)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 42,
+  "pos_end": 44,
+  "title": "NM_000546.6(TP53):c.124_132del (p.Asp42_Met44del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "Q105del, Q12del, Q144del",
+  "pos_start": 144,
+  "pos_end": 144,
+  "title": "NM_000546.6(TP53):c.431_433del (p.Gln144del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 210,
+  "pos_end": 213,
+  "title": "NM_000546.6(TP53):c.628_639del (p.Asn210_Arg213del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 110,
+  "pos_end": 113,
+  "title": "NM_000546.6(TP53):c.324_335del (p.Arg110_Phe113del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 190,
+  "pos_end": 195,
+  "title": "NM_000546.6(TP53):c.569_586del (p.Pro190_Ile195del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 137,
+  "pos_end": 139,
+  "title": "NM_000546.6(TP53):c.409_417del (p.Leu137_Lys139del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 237,
+  "pos_end": 238,
+  "title": "NM_000546.6(TP53):c.708_713del (p.Met237_Cys238del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 158,
+  "pos_end": 159,
+  "title": "NM_000546.6(TP53):c.472_477del (p.Arg158_Ala159del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 252,
+  "pos_end": 254,
+  "title": "NM_000546.6(TP53):c.754_762del (p.Leu252_Ile254del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 307,
+  "pos_end": 308,
+  "title": "NM_000546.6(TP53):c.891_915dup (p.Ala307_Leu308insAlaProArgGluHisTer)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 244,
+  "pos_end": 246,
+  "title": "NM_000546.6(TP53):c.730_738del (p.Gly244_Met246del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "V59del, V218del, V86del, V179del",
+  "pos_start": 218,
+  "pos_end": 218,
+  "title": "NM_000546.6(TP53):c.646GTG[2] (p.Val218del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 238,
+  "pos_end": 246,
+  "title": "NM_000546.6(TP53):c.712_738del (p.Cys238_Met246del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 282,
+  "pos_end": 296,
+  "title": "NM_000546.6(TP53):c.845_889del (p.Arg282_His296del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 153,
+  "pos_end": 155,
+  "title": "NM_000546.6(TP53):c.458_466del (p.Pro153_Thr155del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 148,
+  "pos_end": 153,
+  "title": "NM_000546.6(TP53):c.443_460dup (p.Asp148_Pro153dup)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 199,
+  "pos_end": 204,
+  "title": "NM_000546.6(TP53):c.594_611del (p.Gly199_Glu204del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 155,
+  "pos_end": 156,
+  "title": "NM_000546.6(TP53):c.463_468del (p.Thr155_Arg156del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 281,
+  "pos_end": 283,
+  "title": "NM_000546.6(TP53):c.838_846del (p.Asp281_Arg283del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "P152del, P191del, P59del, P32del",
+  "pos_start": 191,
+  "pos_end": 191,
+  "title": "NM_000546.6(TP53):c.569CTC[1] (p.Pro191del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 244,
+  "pos_end": 248,
+  "title": "NM_000546.6(TP53):c.730_744del (p.Gly244_Arg248del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "I123del, I216del, I255del, I96del",
+  "pos_start": 255,
+  "pos_end": 255,
+  "title": "NM_000546.6(TP53):c.761TCA[1] (p.Ile255del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 108,
+  "pos_end": 113,
+  "title": "NM_000546.6(TP53):c.322_339del (p.Gly108_Phe113del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 239,
+  "pos_end": 245,
+  "title": "NM_000546.6(TP53):c.716_736del (p.Asn239_Gly245del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 220,
+  "pos_end": 222,
+  "title": "NM_000546.6(TP53):c.657_665del (p.Tyr220_Pro222del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 110,
+  "pos_end": 113,
+  "title": "NM_000546.6(TP53):c.328_339del (p.Arg110_Phe113del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "benign",
+  "protein_change": "N30del",
+  "pos_start": 30,
+  "pos_end": 30,
+  "title": "NM_000546.6(TP53):c.85AAC[1] (p.Asn30del)"
+ },
+ {
+  "gene": "TP53",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 150,
+  "pos_end": 153,
+  "title": "NM_000546.6(TP53):c.448_459del (p.Thr150_Pro153del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 463,
+  "pos_end": 464,
+  "title": "NM_007294.4(BRCA1):c.1388_1389insGGCCGGGCGTGGTGGCTCACACCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGTGGATCATGAGGTCAGGNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAATATTTGGGAA (p.Lys463_Thr464insAlaGlyArgGlyGlySerHisLeuTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "benign",
+  "protein_change": "E1144del, E1271del, E1312del, E1313del, E1327del, E1328del, E1329del, E1350del, E1351del, E1352del, E1368del, E1369del, E1370del, E1372del, E1373del, E1391del, E1392del, E1393del, E1397del, E1398del, E1399del, E1412del, E1413del, E1414del, E1436del, E1438del, E1439del, E1440del, E169del, E209del, E210del, E224del, E226del, E227del, E228del, E248del, E249del, E256del, E257del, E266del, E267del, E269del, E270del, E288del, E289del, E290del, E292del, E295del, E296del, E297del, E298del, E310del, E311del, E334del, E335del, E336del, E337del, E571del, E572del",
+  "pos_start": 1440,
+  "pos_end": 1440,
+  "title": "NM_007294.4(BRCA1):c.4320_4322del (p.Glu1440del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1845,
+  "pos_end": 1846,
+  "title": "NM_007294.4(BRCA1):c.5534_5539del (p.Tyr1845_Gln1846del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 512,
+  "pos_end": 513,
+  "title": "NM_007294.4(BRCA1):c.1535_1536insATGA (p.Leu512_His513insTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1129,
+  "pos_end": 1130,
+  "title": "NM_007294.4(BRCA1):c.3376_3386dup (p.Ile1129_Ser1130insHisIleTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1256,
+  "pos_end": 1257,
+  "title": "NM_007294.4(BRCA1):c.3768_3769insAGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGCGGATCACGNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAGAACACA (p.Thr1256_Glu1257insArgProGlyAlaValAlaHisAlaCysAsnProSerThrLeuGlyGlyArgGlyGlyArgIleThrXaaXaaXaaXaaLysLysLysLysLysLysLysAsnThr)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1492,
+  "pos_end": 1493,
+  "title": "NM_007294.4(BRCA1):c.4475_4476insGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGTGGATCATGAGGTCAGGAGATCGAGACCATCCTGGCTAACAAGGTGAAACCNNNNNNNNNNAAAAAAAAAAAAAAAAAAAATAAAGAACCAGG (p.Gly1492_Val1493insAlaGlyArgGlyGlySerArgLeuTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1695,
+  "pos_end": 1696,
+  "title": "NM_007294.4(BRCA1):c.5084_5089del (p.Phe1695_Val1696del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1087,
+  "pos_end": 1088,
+  "title": "NM_007294.4(BRCA1):c.3260_3261insCTA (p.Gly1087_Val1088insTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "R1602del, R1649del, R1670del, R545del, R1520del, R1538del, R1561del, R1580del, R1600del, R1606del, R1630del, R1647del, R1648del, R1671del, R418del, R433del, R466del, R497del, R543del, R544del, R567del, R1480del, R1495del, R1560del, R1601del, R1605del, R1608del, R1622del, R1623del, R1645del, R1646del, R475del, R478del, R499del, R501del, R506del, R520del, R521del, R542del, R780del, R1353del, R1521del, R1522del, R1537del, R1577del, R1621del, R419del, R432del, R437del, R457del, R458del, R476del, R479del, R503del, R504del, R507del, R546del, R781del, R1352del, R1536del, R1559del, R1578del, R1579del, R1582del, R1607del, R1629del, R1644del, R1669del, R369del, R378del, R436del, R456del, R464del, R474del, R498del, R505del, R519del, R568del",
+  "pos_start": 1649,
+  "pos_end": 1649,
+  "title": "NM_007294.4(BRCA1):c.4946_4948del (p.Arg1649del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 23,
+  "pos_end": 25,
+  "title": "NM_007294.4(BRCA1):c.67_75del (p.Glu23_Pro25del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "V233del, V186del, V105del, V106del, V188del, V191del, V163del, V192del, V206del, V65del, V121del, V122del, V144del, V162del, V165del, V166del, V207del, V230del, V232del, V145del, V185del",
+  "pos_start": 233,
+  "pos_end": 233,
+  "title": "NM_007294.4(BRCA1):c.697_699del (p.Val233del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1678,
+  "pos_end": 1679,
+  "title": "NM_007294.4(BRCA1):c.5030_5033dup (p.Asn1678_Leu1679insTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "G1738del, G634del, G1691del, G1759del, G522del, G546del, G547del, G563del, G565del, G568del, G592del, G633del, G1627del, G1648del, G1695del, G1696del, G1697del, G1712del, G1718del, G1719del, G1733del, G1734del, G1737del, G326del, G467del, G1569del, G1584del, G1610del, G1666del, G1670del, G1671del, G1689del, G1736del, G458del, G507del, G525del, G545del, G567del, G586del, G587del, G870del, G1441del, G1442del, G1609del, G1611del, G1625del, G1650del, G1668del, G1669del, G1690del, G1694del, G1735del, G1758del, G508del, G526del, G555del, G564del, G590del, G594del, G596del, G608del, G609del, G635del, G657del, G1626del, G1649del, G1667del, G1710del, G1711del, G1760del, G521del, G553del, G588del, G593del, G595del, G610del, G631del, G632del, G656del, G869del",
+  "pos_start": 1738,
+  "pos_end": 1738,
+  "title": "NM_007294.4(BRCA1):c.5210GAG[1] (p.Gly1738del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "A1693del, A1714del, A589del, A1646del, A1396del, A1565del, A1580del, A1581del, A1603del, A1623del, A1644del, A1666del, A1667del, A422del, A462del, A463del, A502del, A542del, A547del, A565del, A611del, A612del, A520del, A564del, A1397del, A1539del, A1604del, A1621del, A1622del, A1645del, A1650del, A1690del, A476del, A480del, A510del, A519del, A1524del, A1564del, A1566del, A1582del, A1624del, A1626del, A1649del, A1652del, A1665del, A1673del, A1688del, A1689del, A1691del, A1713del, A413del, A481del, A500del, A518del, A523del, A545del, A548del, A549del, A551del, A586del, A587del, A590del, A824del, A825del, A1605del, A1651del, A1674del, A1692del, A1715del, A281del, A477del, A501del, A508del, A522del, A541del, A543del, A550del, A563del, A588del",
+  "pos_start": 1693,
+  "pos_end": 1693,
+  "title": "NM_007294.4(BRCA1):c.5078_5080del (p.Ala1693del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "V1688del, V1709del, V1641del, V584del, V1392del, V1575del, V1598del, V1599del, V1618del, V1639del, V1644del, V1647del, V1661del, V1686del, V417del, V472del, V517del, V536del, V537del, V581del, V585del, V606del, V1621del, V1640del, V1662del, V1669del, V1708del, V1710del, V496del, V497del, V513del, V514del, V543del, V544del, V559del, V583del, V819del, V1391del, V1519del, V1559del, V1560del, V1561del, V1600del, V1619del, V1645del, V1683del, V1684del, V1687del, V408del, V471del, V476del, V495del, V505del, V515del, V518del, V538del, V545del, V546del, V558del, V560del, V582del, V820del, V1534del, V1576del, V1577del, V1616del, V1617del, V1646del, V1660del, V1668del, V1685del, V457del, V458del, V475del, V503del, V540del, V542del, V607del",
+  "pos_start": 1688,
+  "pos_end": 1688,
+  "title": "NM_007294.4(BRCA1):c.5059GTT[1] (p.Val1688del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "H1673del, H1694del, H569del, H1626del, H1377del, H1545del, H1560del, H1561del, H1583del, H1602del, H1603del, H1629del, H1631del, H1645del, H1647del, H442del, H461del, H498del, H499del, H527del, H529del, H530del, H543del, H570del, H1562del, H1585del, H1601del, H1604del, H1625del, H1632del, H1653del, H1654del, H1668del, H1670del, H402del, H460del, H490del, H500del, H521del, H522del, H531del, H544del, H545del, H567del, H592del, H804del, H1376del, H1544del, H1624del, H1630del, H1646del, H1669del, H1672del, H1695del, H393del, H456del, H457del, H488del, H502del, H525del, H528del, H566del, H568del, H591del, H1504del, H1519del, H1546del, H1584del, H1606del, H1671del, H1693del, H443del, H480del, H481del, H482del, H503del, H523del, H805del",
+  "pos_start": 1673,
+  "pos_end": 1673,
+  "title": "NM_007294.4(BRCA1):c.5014CAC[1] (p.His1673del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "benign",
+  "protein_change": "E1115del, E1068del, E1004del, E1047del, E819del, E947del, E1026del, E1045del, E1048del, E1074del, E1088del, E1089del, E1114del, E1003del, E1044del, E1067del, E1112del, E1027del, E1073del, E987del, E988del",
+  "pos_start": 1115,
+  "pos_end": 1115,
+  "title": "NM_007294.4(BRCA1):c.3341AAG[1] (p.Glu1115del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 503,
+  "pos_end": 504,
+  "title": "NM_007294.4(BRCA1):c.1499_1508dup (p.Lys503_Arg504insTer)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "benign",
+  "protein_change": "D369del, D322del, D258del, D281del, D328del, D241del, D280del, D302del, D327del, D343del, D242del, D257del, D298del, D301del, D321del, D342del, D73del, D201del, D299del, D366del, D368del",
+  "pos_start": 369,
+  "pos_end": 369,
+  "title": "NM_007294.4(BRCA1):c.1106_1108del (p.Asp369del)"
+ },
+ {
+  "gene": "BRCA1",
+  "label": "benign",
+  "protein_change": "S616del, S569del, S320del, S489del, S505del, S568del, S574del, S575del, S589del, S488del, S504del, S528del, S549del, S613del, S527del, S590del, S615del, S448del, S545del, S546del, S548del",
+  "pos_start": 616,
+  "pos_end": 616,
+  "title": "NM_007294.4(BRCA1):c.1843TCT[1] (p.Ser616del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2696,
+  "pos_end": 2697,
+  "title": "NM_000059.4(BRCA2):c.8087_8088insATGTCTCTGAAATTTCATTTCA (p.Leu2696_Ser2697insCysLeuTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2745,
+  "pos_end": 2746,
+  "title": "NM_000059.4(BRCA2):c.8235_8236insGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGCGGATCACGAGGTCANNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAGAATGGCAGACTG (p.Leu2745_Thr2746insGlyArgAlaArgTrpLeuThrProValIleProAlaLeuTrpGluAlaGluAlaGlyGlySerArgGlyXaaXaaXaaXaaLysLysLysLysLysLysLysLysAsnGlyArgLeu)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "benign",
+  "protein_change": "N1297del",
+  "pos_start": 1297,
+  "pos_end": 1297,
+  "title": "NM_000059.4(BRCA2):c.3887ATA[1] (p.Asn1297del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 751,
+  "pos_end": 752,
+  "title": "NM_000059.4(BRCA2):c.2225_2252dup (p.Thr751_Asp752insThrPheLysSerGlyIleGlnTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 3025,
+  "pos_end": 3026,
+  "title": "NM_000059.4(BRCA2):c.9073_9078del (p.Ile3025_Gln3026del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1070,
+  "pos_end": 1071,
+  "title": "NM_000059.4(BRCA2):c.3209_3210insTGCATAAAAGACATTTATGCAGCCAAAAAACACATGAAGAAATGCTCATCATCACTGGCCATCAGAGAAATGCAAATCAAAACCACTATGAGATATCATCTCACACCANNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAATACTGTATCTGC (p.Ala1070_His1071insAlaTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 3124,
+  "pos_end": 3127,
+  "title": "NM_000059.4(BRCA2):c.9370_9381del (p.Asn3124_Trp3127del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2584,
+  "pos_end": 2585,
+  "title": "NM_000059.4(BRCA2):c.7745_7751dup (p.Gly2584_Gly2585insTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1799,
+  "pos_end": 1800,
+  "title": "NM_000059.4(BRCA2):c.5396_5397insTTCCCTCTCCCTCTCCCTCTCCCTCTCCCTCTCCCTCTCTCCACGGTCTCCTTCCACGGTCTCCCTCTGATGCCGAGCCAAAGCTGGACGGTACTNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (p.Ala1799_Tyr1800insSerLeuSerLeuSerLeuSerLeuSerLeuSerLeuSerProArgSerProSerThrValSerLeuTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2687,
+  "pos_end": 2688,
+  "title": "NM_000059.4(BRCA2):c.8059_8064del (p.Val2687_Leu2688del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 137,
+  "pos_end": 138,
+  "title": "NM_000059.4(BRCA2):c.403_410dup (p.Ser137_Cys138insTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 29,
+  "pos_end": 50,
+  "title": "NM_000059.4(BRCA2):c.82_147del (p.Leu29_Ser50del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 3129,
+  "pos_end": 3130,
+  "title": "NM_000059.4(BRCA2):c.9386_9387insCTGATTTGGACCACT (p.Pro3129_Glu3130insTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 3365,
+  "pos_end": 3366,
+  "title": "NM_000059.4(BRCA2):c.10094_10095insGAATTATAT (p.Val3365_Ser3366insAsnTyrIle)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "benign",
+  "protein_change": "N1878del",
+  "pos_start": 1878,
+  "pos_end": 1878,
+  "title": "NM_000059.4(BRCA2):c.5629AAC[1] (p.Asn1878del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2992,
+  "pos_end": 3033,
+  "title": "NM_000059.4(BRCA2):c.8975_9100del (p.Pro2992_Thr3033del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2744,
+  "pos_end": 2748,
+  "title": "NM_000059.4(BRCA2):c.8229_8243del (p.Arg2744_Gly2748del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "E2599del",
+  "pos_start": 2599,
+  "pos_end": 2599,
+  "title": "NM_000059.4(BRCA2):c.7792GAA[1] (p.Glu2599del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2367,
+  "pos_end": 2368,
+  "title": "NM_000059.4(BRCA2):c.7082_7100dup (p.Thr2367_Leu2368insPheValTer)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "benign",
+  "protein_change": "E1382del",
+  "pos_start": 1382,
+  "pos_end": 1382,
+  "title": "NM_000059.4(BRCA2):c.4143AGA[1] (p.Glu1382del)"
+ },
+ {
+  "gene": "BRCA2",
+  "label": "benign",
+  "protein_change": "T1302del",
+  "pos_start": 1302,
+  "pos_end": 1302,
+  "title": "NM_000059.4(BRCA2):c.3901ACT[1] (p.Thr1302del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "F241del, F414del, F44del",
+  "pos_start": 241,
+  "pos_end": 241,
+  "title": "NM_000314.8(PTEN):c.721_723del (p.Phe241del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 237,
+  "pos_end": 242,
+  "title": "NM_000314.8(PTEN):c.709_726del (p.Lys237_Glu242del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 29,
+  "pos_end": 33,
+  "title": "NM_000314.8(PTEN):c.85_99del (p.Tyr29_Ile33del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1,
+  "pos_end": 6,
+  "title": "NM_000314.8(PTEN):c.-312_18del (p.Met1_Lys6del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 113,
+  "pos_end": 130,
+  "title": "NM_000314.8(PTEN):c.338_391del (p.Ser113_Arg130del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 243,
+  "pos_end": 246,
+  "title": "NM_000314.8(PTEN):c.729_740del (p.Phe243_Pro246del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 105,
+  "pos_end": 106,
+  "title": "NM_000314.8(PTEN):c.313_318del (p.Cys105_Glu106del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 255,
+  "pos_end": 256,
+  "title": "NM_000314.8(PTEN):c.765_766insTTC (p.Val255_Glu256insPhe)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 325,
+  "pos_end": 326,
+  "title": "NM_000314.8(PTEN):c.972_977del (p.Leu325_Asp326del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "D225del, D52del",
+  "pos_start": 52,
+  "pos_end": 52,
+  "title": "NM_000314.8(PTEN):c.152ATG[1] (p.Asp52del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "M134del, M307del",
+  "pos_start": 134,
+  "pos_end": 134,
+  "title": "NM_000314.8(PTEN):c.402_404del (p.Met134del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "benign",
+  "protein_change": "A17del",
+  "pos_start": 17,
+  "pos_end": 17,
+  "title": "NM_000314.8(PTEN):c.-500GGC[4]"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "I33del, I206del",
+  "pos_start": 33,
+  "pos_end": 33,
+  "title": "NM_000314.8(PTEN):c.94ATT[1] (p.Ile33del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "Y76del, Y249del",
+  "pos_start": 76,
+  "pos_end": 76,
+  "title": "NM_000314.8(PTEN):c.226_228del (p.Tyr76del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 247,
+  "pos_end": 248,
+  "title": "NM_000314.8(PTEN):c.738_743del (p.Leu247_Pro248del)"
+ },
+ {
+  "gene": "PTEN",
+  "label": "pathogenic",
+  "protein_change": "Y178del, Y351del",
+  "pos_start": 178,
+  "pos_end": 178,
+  "title": "NM_000314.8(PTEN):c.526TAT[2] (p.Tyr178del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 36,
+  "pos_end": 37,
+  "title": "NM_000249.4(MLH1):c.107_112del (p.Ile36_Glu37del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "L244del, L487del, L227del, L585del, L344del, L552del",
+  "pos_start": 585,
+  "pos_end": 585,
+  "title": "NM_000249.4(MLH1):c.1753_1755del (p.Leu585del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 113,
+  "pos_end": 119,
+  "title": "NM_000249.4(MLH1):c.338_358del (p.Val113_Thr119del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 644,
+  "pos_end": 645,
+  "title": "NM_000249.4(MLH1):c.1928_1931dup (p.Asp644_Asn645insTer)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 30,
+  "pos_end": 36,
+  "title": "NM_000249.4(MLH1):c.88_108del (p.Asn30_Ile36del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "L582del, L374del, L517del, L257del, L274del, L615del",
+  "pos_start": 615,
+  "pos_end": 615,
+  "title": "NM_000249.4(MLH1):c.1843_1845del (p.Leu615del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 585,
+  "pos_end": 591,
+  "title": "NM_000249.4(MLH1):c.1752_1772del (p.Leu585_Asp591del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 244,
+  "pos_end": 245,
+  "title": "NM_000249.4(MLH1):c.729_734del (p.Gly244_Tyr245del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 530,
+  "pos_end": 532,
+  "title": "NM_000249.4(MLH1):c.1589_1597del (p.Phe530_Gly532del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "T45del",
+  "pos_start": 45,
+  "pos_end": 45,
+  "title": "NM_000249.4(MLH1):c.134_136del (p.Thr45del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 678,
+  "pos_end": 683,
+  "title": "NM_000249.4(MLH1):c.2032_2049del (p.Lys678_Phe683del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 325,
+  "pos_end": 333,
+  "title": "NM_000249.4(MLH1):c.974_1000del (p.Arg325_Lys333del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 162,
+  "pos_end": 174,
+  "title": "NM_000249.4(MLH1):c.485_523del (p.Arg162_Gly174del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "D12del",
+  "pos_start": 12,
+  "pos_end": 12,
+  "title": "NM_000249.4(MLH1):c.36_38del (p.Asp12del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 561,
+  "pos_end": 562,
+  "title": "NM_000249.4(MLH1):c.1681_1686del (p.Tyr561_Gln562del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "Q230del, Q295del, Q328del, Q87del",
+  "pos_start": 328,
+  "pos_end": 328,
+  "title": "NM_000249.4(MLH1):c.978GCA[2] (p.Gln328del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 751,
+  "pos_end": 752,
+  "title": "NM_000249.4(MLH1):c.2251_2256del (p.Lys751_Val752del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 57,
+  "pos_end": 60,
+  "title": "NM_000249.4(MLH1):c.170_181del (p.Lys57_Gln60del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 66,
+  "pos_end": 67,
+  "title": "NM_000249.4(MLH1):c.195_200del (p.Thr66_Gly67del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 746,
+  "pos_end": 749,
+  "title": "NM_000249.4(MLH1):c.2236_2247del (p.Leu746_Leu749del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "F683del, F442del, F325del, F628del, F652del, F650del, F342del, F585del",
+  "pos_start": 683,
+  "pos_end": 683,
+  "title": "NM_000249.4(MLH1):c.2048_2050del (p.Phe683del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 305,
+  "pos_end": 308,
+  "title": "NM_000249.4(MLH1):c.912_923del (p.Val305_His308del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "T82del",
+  "pos_start": 82,
+  "pos_end": 82,
+  "title": "NM_000249.4(MLH1):c.242CTA[1] (p.Thr82del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "I330del, I232del, I89del, I297del",
+  "pos_start": 330,
+  "pos_end": 330,
+  "title": "NM_000249.4(MLH1):c.988_990del (p.Ile330del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "I262del, I164del, I21del, I229del",
+  "pos_start": 262,
+  "pos_end": 262,
+  "title": "NM_000249.4(MLH1):c.782TCA[1] (p.Ile262del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 98,
+  "pos_end": 101,
+  "title": "NM_000249.4(MLH1):c.293_304del (p.Gly98_Gly101del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "E71del",
+  "pos_start": 71,
+  "pos_end": 71,
+  "title": "NM_000249.4(MLH1):c.210AGA[1] (p.Glu71del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "V612del, V514del, V271del, V371del, V579del, V254del",
+  "pos_start": 612,
+  "pos_end": 612,
+  "title": "NM_000249.4(MLH1):c.1832TTG[1] (p.Val612del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "F530del, F432del, F497del, F172del, F289del, F189del",
+  "pos_start": 530,
+  "pos_end": 530,
+  "title": "NM_000249.4(MLH1):c.1588_1590del (p.Phe530del)"
+ },
+ {
+  "gene": "MLH1",
+  "label": "pathogenic",
+  "protein_change": "K618del, K377del, K520del, K277del, K585del, K260del",
+  "pos_start": 618,
+  "pos_end": 618,
+  "title": "NM_000249.4(MLH1):c.1846AAG[2] (p.Lys618del)"
+ },
+ {
+  "gene": "APC",
+  "label": "pathogenic",
+  "protein_change": ":2460del, :2715del, :2826del, :2561del, :2684del, :2743del, :2785del, :2816del, :2819del, :2844del, :2854del, :2872del, :2761del, :2837del, :2718del, :2753del, :2803del, :2834del, :2862del",
+  "pos_start": 2844,
+  "pos_end": 2844,
+  "title": "NM_000038.6(APC):c.8529_8531del (p.Ter2844del)"
+ },
+ {
+  "gene": "APC",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1356,
+  "pos_end": 1357,
+  "title": "NM_000038.6(APC):c.4067_4068insTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTNNTTGTTGGTTTAAAGTCTGTTTTATCAGAGACTAGGATTGCAACCCCTGCCTTTTTTTGTTTTCCATTGGCTTGGTAGATCTTCCTCCA (p.Ser1356_Gly1357insPhePhePhePhePhePhePhePhePhePhePhePhePheXaaCysTrpPheLysValCysPheIleArgAspTer)"
+ },
+ {
+  "gene": "APC",
+  "label": "pathogenic",
+  "protein_change": "T491del, T509del, T226del, T349del, T383del, T481del, T519del, T527del, T418del, T468del, T484del, T408del, T450del",
+  "pos_start": 509,
+  "pos_end": 509,
+  "title": "NM_000038.6(APC):c.1525_1527del (p.Thr509del)"
+ },
+ {
+  "gene": "APC",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 2122,
+  "pos_end": 2122,
+  "title": "NM_000038.6(APC):c.6354TGC[5] (p.Ala2122dup)"
+ },
+ {
+  "gene": "APC",
+  "label": "benign",
+  "protein_change": "E1157del, E1139del, E1132del, E997del, E1066del, E1129del, E1167del, E1175del, E874del, E1031del, E1056del, E1116del, E1098del",
+  "pos_start": 1157,
+  "pos_end": 1157,
+  "title": "NM_000038.6(APC):c.3462AGA[2] (p.Glu1157del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "H553del",
+  "pos_start": 553,
+  "pos_end": 553,
+  "title": "NM_001042492.3(NF1):c.1656TCA[1] (p.His553del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 232,
+  "pos_end": 233,
+  "title": "NM_001042492.3(NF1):c.695_696insTATAAATCATGCTGCTATAAAGACACATGCACACGTATGTTTATTGCGGCACTATTCACAATAGCAAAGACTNNNNNNNNNNNNNNNNNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA (p.Thr232_Lys233insIleAsnHisAlaAlaIleLysThrHisAlaHisValCysLeuLeuArgHisTyrSerGlnTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L1425del, L1446del",
+  "pos_start": 1446,
+  "pos_end": 1446,
+  "title": "NM_001042492.3(NF1):c.4335_4337del (p.Leu1446del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 967,
+  "pos_end": 986,
+  "title": "NM_001042492.3(NF1):c.2900_2959del (p.Ile967_Ala986del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 507,
+  "pos_end": 508,
+  "title": "NM_001042492.3(NF1):c.1518_1523del (p.Leu507_Leu508del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1861,
+  "pos_end": 1862,
+  "title": "NM_001042492.3(NF1):c.5580_5585del (p.Asn1861_Leu1862del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1788,
+  "pos_end": 1789,
+  "title": "NM_001042492.3(NF1):c.5335_5364dup (p.Ile1788_Glu1789insLeuAsnAspIleTyrTyrAlaSerGluIle)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 691,
+  "pos_end": 700,
+  "title": "NM_001042492.3(NF1):c.2070_2099del (p.Leu691_Thr700del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1440,
+  "pos_end": 1441,
+  "title": "NM_001042492.3(NF1):c.4321_4322insATT (p.Lys1440_Leu1441insTyr)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1779,
+  "pos_end": 1780,
+  "title": "NM_001042492.3(NF1):c.5336_5337insTTTTTTTTTTTTTTTTTTTTNNNNNNNNNNCCTCGTGATCCGCCCGCCTCGGCCTCCCAAAGTGCTGGGATTACAGGCGTGAGCCACCGCGCCCGGCCGGCAATCAGTCTTTCT (p.Leu1779_Asn1780insPhePhePhePhePhePheXaaXaaXaaXaaLeuValIleArgProProArgProProLysValLeuGlyLeuGlnAlaTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 578,
+  "pos_end": 579,
+  "title": "NM_001042492.3(NF1):c.1732_1737del (p.Leu578_Phe579del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L43del",
+  "pos_start": 43,
+  "pos_end": 43,
+  "title": "NM_001042492.3(NF1):c.127_129del (p.Leu43del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1453,
+  "pos_end": 1457,
+  "title": "NM_001042492.3(NF1):c.4358_4372del (p.Val1453_Lys1457del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2154,
+  "pos_end": 2159,
+  "title": "NM_001042492.3(NF1):c.6459_6476del (p.Thr2154_Pro2159del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 142,
+  "pos_end": 146,
+  "title": "NM_001042492.3(NF1):c.425_439del (p.Leu142_Ser146del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2086,
+  "pos_end": 2087,
+  "title": "NM_001042492.3(NF1):c.6202_6257dup (p.Leu2086_Met2087insLeuTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2061,
+  "pos_end": 2062,
+  "title": "NM_001042492.3(NF1):c.6182_6183insGGCCGCGCCGGCGAGCGCCGCCCGGGAGGCAGCGGCTGGAGGAGCGGACGGGCCCCGCGGGGCCCNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAATAATTGACAAGAC (p.Thr2061_Cys2062insAlaAlaProAlaSerAlaAlaArgGluAlaAlaAlaGlyGlyAlaAspGlyProArgGlyAlaXaaXaaXaaXaaLysLysLysLysLysLysLysAsnAsnTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1458,
+  "pos_end": 1460,
+  "title": "NM_001042492.3(NF1):c.4372_4380del (p.Glu1458_His1460del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1850,
+  "pos_end": 1851,
+  "title": "NM_001042492.3(NF1):c.5549_5554del (p.Val1850_Pro1851del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 713,
+  "pos_end": 715,
+  "title": "NM_001042492.3(NF1):c.2137_2145del (p.Leu713_Glu715del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 499,
+  "pos_end": 500,
+  "title": "NM_001042492.3(NF1):c.1496_1501del (p.Leu499_Ile500del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L274del",
+  "pos_start": 274,
+  "pos_end": 274,
+  "title": "NM_001042492.3(NF1):c.820_822del (p.Leu274del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 577,
+  "pos_end": 578,
+  "title": "NM_001042492.3(NF1):c.1729_1734del (p.Met577_Leu578del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L1390del, L1411del",
+  "pos_start": 1411,
+  "pos_end": 1411,
+  "title": "NM_001042492.3(NF1):c.4231_4233del (p.Leu1411del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1106,
+  "pos_end": 1108,
+  "title": "NM_001042492.3(NF1):c.3317_3325del (p.Tyr1106_Thr1108del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2116,
+  "pos_end": 2117,
+  "title": "NM_001042492.3(NF1):c.6320_6345dup (p.Leu2116_Ser2117insLeuSerTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "D1158del",
+  "pos_start": 1158,
+  "pos_end": 1158,
+  "title": "NM_001042492.3(NF1):c.3471_3473del (p.Asp1158del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "I1284del",
+  "pos_start": 1284,
+  "pos_end": 1284,
+  "title": "NM_001042492.3(NF1):c.3849AAT[1] (p.Ile1284del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1531,
+  "pos_end": 1555,
+  "title": "NM_001042492.3(NF1):c.4590_4664del (p.Val1531_Ala1555del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 293,
+  "pos_end": 294,
+  "title": "NM_001042492.3(NF1):c.839_878dup (p.Asn293_Met294insAsnProGlyTyrIleGlnArgArgGlyTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2337,
+  "pos_end": 2340,
+  "title": "NM_001042492.3(NF1):c.7009_7020del (p.Leu2337_Gln2340del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 301,
+  "pos_end": 303,
+  "title": "NM_001042492.3(NF1):c.900_908del (p.Asp301_Leu303del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 230,
+  "pos_end": 231,
+  "title": "NM_001042492.3(NF1):c.690_691insAAGCTACTCGGGAGGCTGAGGCAGGAGAATGGCGTGAACCCGGGAGGCGGAGCTTGCAGTGAGCCGAGATCGCGNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAGAAAATTATCCAGATGAA (p.Glu230_Phe231insLysLeuLeuGlyArgLeuArgGlnGluAsnGlyValAsnProGlyGlyGlyAlaCysSerGluProArgSerArgXaaXaaXaaLysLysLysLysLysLysLysGluAsnTyrProAspGlu)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "Y1545del, Y1524del",
+  "pos_start": 1545,
+  "pos_end": 1545,
+  "title": "NM_001042492.3(NF1):c.4634_4636del (p.Tyr1545del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 439,
+  "pos_end": 440,
+  "title": "NM_001042492.3(NF1):c.1299_1314dup (p.Leu439_Arg440insSerLeuGlyTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 955,
+  "pos_end": 956,
+  "title": "NM_001042492.3(NF1):c.2862_2867del (p.Asp955_Thr956del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2318,
+  "pos_end": 2319,
+  "title": "NM_001042492.3(NF1):c.6953_6955dup (p.Val2318_Ala2319insVal)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 500,
+  "pos_end": 501,
+  "title": "NM_001042492.3(NF1):c.1502_1503insGGAAATTCA (p.Ile500_His501insGlnGluIle)"
+ },
+ {
+  "gene": "NF1",
+  "label": "benign",
+  "protein_change": "V2711del, V2732del",
+  "pos_start": 2732,
+  "pos_end": 2732,
+  "title": "NM_001042492.3(NF1):c.8194_8196del (p.Val2732del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L552del",
+  "pos_start": 552,
+  "pos_end": 552,
+  "title": "NM_001042492.3(NF1):c.1652TTC[1] (p.Leu552del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1237,
+  "pos_end": 1238,
+  "title": "NM_001042492.3(NF1):c.3709_3714del (p.Asp1237_Glu1238del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "I1679del, I1658del",
+  "pos_start": 1679,
+  "pos_end": 1679,
+  "title": "NM_001042492.3(NF1):c.5035_5037del (p.Ile1679del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1466,
+  "pos_end": 1474,
+  "title": "NM_001042492.3(NF1):c.4397_4423del (p.Asp1466_Ala1474del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1270,
+  "pos_end": 1279,
+  "title": "NM_001042492.3(NF1):c.3809_3838del (p.Ser1270_Ser1279del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2294,
+  "pos_end": 2302,
+  "title": "NM_001042492.3(NF1):c.6880_6906del (p.Thr2294_Gln2302del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1267,
+  "pos_end": 1268,
+  "title": "NM_001042492.3(NF1):c.3802_3803insGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGCGGATCACGAGGTCANNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAGAAGTAGAATTGG (p.Leu1267_Ala1268insGlyProGlyAlaValAlaHisAlaCysAsnProSerThrLeuGlyGlyArgGlyGlyArgIleThrArgSerXaaXaaXaaXaaLysLysLysLysLysLysLysGluValGluLeu)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 708,
+  "pos_end": 709,
+  "title": "NM_001042492.3(NF1):c.2123_2128del (p.Ser708_Cys709del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1809,
+  "pos_end": 1810,
+  "title": "NM_001042492.3(NF1):c.5378_5426dup (p.Pro1809_Leu1810insSerArgTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "P1433del, P1412del",
+  "pos_start": 1431,
+  "pos_end": 1432,
+  "title": "NM_001042492.3(NF1):c.4292_4293insGGCCGGGCGCAGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGCGGATCACGAGGTCAGGAGATCGAGACCATCCTGACTAAAACNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAAAGCC (p.Pro1431_Pro1432insAlaGlyArgSerGlySerArgLeuTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L274del",
+  "pos_start": 274,
+  "pos_end": 274,
+  "title": "NM_001042492.3(NF1):c.819_821del (p.Leu274del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 909,
+  "pos_end": 910,
+  "title": "NM_001042492.3(NF1):c.2726_2727insTAGGACTACAAATACGGACCAATGTTAAGGATCTGGTTGGTCTAGAATTGAGTCCTGCTC (p.Val909_Gly910insArgThrThrAsnThrAspGlnCysTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2343,
+  "pos_end": 2344,
+  "title": "NM_001042492.3(NF1):c.7030_7031insAAAACCTGCATACTTTAGATAGTCTCCGTATATTCAATGACAAGGTAAGCAAACTTTGCCTTGAGGTTCCTAGATTACTCAAATTTAGTACNNNNNNNNNNNNNNNNNNAAAAAAAAAAAAAAAAA (p.His2343_Thr2344insLysAsnLeuHisThrLeuAspSerLeuArgIlePheAsnAspLysValSerLysLeuCysLeuGluValProArgLeuLeuLysPheSerThrXaaXaaXaaXaaXaaXaaLysLysLysLysLys)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 957,
+  "pos_end": 958,
+  "title": "NM_001042492.3(NF1):c.2868_2873del (p.Asn957_Thr958del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1412,
+  "pos_end": 1413,
+  "title": "NM_001042492.3(NF1):c.4235_4240del (p.Arg1412_Phe1413del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "D1516del, D1537del",
+  "pos_start": 1537,
+  "pos_end": 1537,
+  "title": "NM_001042492.3(NF1):c.4608_4611delinsC (p.Asp1537del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "M1023del",
+  "pos_start": 1023,
+  "pos_end": 1023,
+  "title": "NM_001042492.3(NF1):c.3063_3065del (p.Met1023del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L194del",
+  "pos_start": 194,
+  "pos_end": 194,
+  "title": "NM_001042492.3(NF1):c.579_581del (p.Leu194del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2296,
+  "pos_end": 2301,
+  "title": "NM_001042492.3(NF1):c.6886_6903del (p.Ile2296_Leu2301del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 91,
+  "pos_end": 92,
+  "title": "NM_001042492.3(NF1):c.270_272dup (p.Glu91_Lys92insGlu)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 793,
+  "pos_end": 794,
+  "title": "NM_001042492.3(NF1):c.2350_2378dup (p.Asn793_Tyr794insGlyAsnLysGlnGlnSerTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "V2230del, V2251del",
+  "pos_start": 2251,
+  "pos_end": 2251,
+  "title": "NM_001042492.3(NF1):c.6747TGT[1] (p.Val2251del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1448,
+  "pos_end": 1449,
+  "title": "NM_001042492.3(NF1):c.4344_4345insCCT (p.Ser1448_Ile1449insPro)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "W696del",
+  "pos_start": 696,
+  "pos_end": 696,
+  "title": "NM_001042492.3(NF1):c.2086_2088del (p.Trp696del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 913,
+  "pos_end": 914,
+  "title": "NM_001042492.3(NF1):c.2695_2738dup (p.Ile913_Arg914insCysProTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1254,
+  "pos_end": 1256,
+  "title": "NM_001042492.3(NF1):c.3759_3767del (p.Tyr1254_Leu1256del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2120,
+  "pos_end": 2121,
+  "title": "NM_001042492.3(NF1):c.6316_6359dup (p.Ala2120_Ser2121insLeuLeuLeuSerTer)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 241,
+  "pos_end": 243,
+  "title": "NM_001042492.3(NF1):c.722_730delATATGGCTG (p.Asp241_Ala243del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "R601del",
+  "pos_start": 601,
+  "pos_end": 601,
+  "title": "NM_001042492.3(NF1):c.1801_1803del (p.Arg601del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1510,
+  "pos_end": 1514,
+  "title": "NM_001042492.3(NF1):c.4529_4543del (p.Leu1510_Asn1514del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2359,
+  "pos_end": 2367,
+  "title": "NM_001042492.3(NF1):c.7076_7102del (p.Val2359_Leu2367del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1679,
+  "pos_end": 1680,
+  "title": "NM_001042492.3(NF1):c.5030TCTATA[1] (p.Ile1679_Tyr1680del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 780,
+  "pos_end": 781,
+  "title": "NM_001042492.3(NF1):c.2338_2343del (p.Thr780_His781del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "A2420del, A2441del",
+  "pos_start": 2441,
+  "pos_end": 2441,
+  "title": "NM_001042492.3(NF1):c.7317AGC[1] (p.Ala2441del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "L899del",
+  "pos_start": 899,
+  "pos_end": 899,
+  "title": "NM_001042492.3(NF1):c.2693TGT[1] (p.Leu899del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 222,
+  "pos_end": 223,
+  "title": "NM_001042492.3(NF1):c.660_665del (p.Asn222_Trp223del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "V253del",
+  "pos_start": 253,
+  "pos_end": 253,
+  "title": "NM_001042492.3(NF1):c.755TGG[1] (p.Val253del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "M1215del",
+  "pos_start": 1215,
+  "pos_end": 1215,
+  "title": "NM_001042492.3(NF1):c.3639_3641del (p.Met1215del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "K2286del, K2307del",
+  "pos_start": 2307,
+  "pos_end": 2307,
+  "title": "NM_001042492.3(NF1):c.6919_6921del (p.Lys2307del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "E1438del, E1459del",
+  "pos_start": 1459,
+  "pos_end": 1459,
+  "title": "NM_001042492.3(NF1):c.4372GAA[1] (p.Glu1459del)"
+ },
+ {
+  "gene": "NF1",
+  "label": "pathogenic",
+  "protein_change": "M992del",
+  "pos_start": 992,
+  "pos_end": 992,
+  "title": "NM_001042492.3(NF1):c.2970_2972del (p.Met992del)"
+ },
+ {
+  "gene": "RB1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 828,
+  "pos_end": 829,
+  "title": "NM_000321.3(RB1):c.2483_2484insGAAATAAAAGA (p.Arg828_Ser829insLysTer)"
+ },
+ {
+  "gene": "RB1",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 28,
+  "pos_end": 29,
+  "title": "NM_000321.3(RB1):c.69GCC[2] (p.Pro28_Pro29del)"
+ },
+ {
+  "gene": "RB1",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 124,
+  "pos_end": 125,
+  "title": "NM_001162498.3(LPAR6):c.370_375del (p.Ser124_Lys125del)"
+ },
+ {
+  "gene": "RB1",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 17,
+  "pos_end": 18,
+  "title": "NM_000321.3(RB1):c.45_50del (p.Ala17_Ala18del)"
+ },
+ {
+  "gene": "RB1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 797,
+  "pos_end": 798,
+  "title": "NM_000321.3(RB1):c.2363_2384dup (p.Leu797_Arg798insGlnValSerTerProLeu)"
+ },
+ {
+  "gene": "RB1",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 16,
+  "pos_end": 18,
+  "title": "NM_000321.3(RB1):c.45_53del (p.Ala16_Ala18del)"
+ },
+ {
+  "gene": "RB1",
+  "label": "pathogenic",
+  "protein_change": "N480del",
+  "pos_start": 480,
+  "pos_end": 480,
+  "title": "NM_000321.3(RB1):c.1436ACA[1] (p.Asn480del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "I752del",
+  "pos_start": 752,
+  "pos_end": 752,
+  "title": "NM_000152.5(GAA):c.2252TCA[1] (p.Ile752del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 844,
+  "pos_end": 847,
+  "title": "NM_000152.5(GAA):c.2530_2541del (p.Ala844_Leu847del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 400,
+  "pos_end": 403,
+  "title": "NM_000152.5(GAA):c.1199_1210del (p.Val400_Asn403del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 607,
+  "pos_end": 612,
+  "title": "NM_000152.5(GAA):c.1819_1836del (p.Gly607_His612del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 551,
+  "pos_end": 552,
+  "title": "NM_000152.5(GAA):c.1651_1656del (p.Thr551_Leu552del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 625,
+  "pos_end": 627,
+  "title": "NM_000152.5(GAA):c.1874_1882del (p.Ala625_Ser627del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 154,
+  "pos_end": 156,
+  "title": "NM_000152.5(GAA):c.461_469del (p.Arg154_Thr156del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "E656del",
+  "pos_start": 656,
+  "pos_end": 656,
+  "title": "NM_000152.5(GAA):c.1962_1964del (p.Glu656del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "N470del",
+  "pos_start": 470,
+  "pos_end": 470,
+  "title": "NM_000152.5(GAA):c.1408_1410del (p.Asn470del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 154,
+  "pos_end": 155,
+  "title": "NM_000152.5(GAA):c.460_465del (p.Arg154_Thr155del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "M440del",
+  "pos_start": 440,
+  "pos_end": 440,
+  "title": "NM_000152.5(GAA):c.1317GAT[1] (p.Met440del)"
+ },
+ {
+  "gene": "GAA",
+  "label": "pathogenic",
+  "protein_change": "N675del",
+  "pos_start": 675,
+  "pos_end": 675,
+  "title": "NM_000152.5(GAA):c.2021ACA[1] (p.Asn675del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 78,
+  "pos_end": 79,
+  "title": "NM_000202.8(IDS):c.231_236del (p.Phe78_Ala79del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 468,
+  "pos_end": 469,
+  "title": "NM_000202.8(IDS):c.1396_1404dup (p.Arg468_Pro469insTyrProArg)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 464,
+  "pos_end": 466,
+  "title": "NM_000202.8(IDS):c.1390_1398del (p.Ser464_Tyr466del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 433,
+  "pos_end": 435,
+  "title": "NM_000202.8(IDS):c.1298_1306del (p.Arg433_Gly435del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 408,
+  "pos_end": 409,
+  "title": "NM_000202.8(IDS):c.1224_1225insGGG (p.Pro408_Thr409insGly)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 416,
+  "pos_end": 417,
+  "title": "NM_000202.8(IDS):c.1197_1250dup (p.Leu416_Gln417insHisLeuValGluLeuValSerLeuPheProThrLeuAlaGlyLeuAlaGlyLeu)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 354,
+  "pos_end": 357,
+  "title": "NM_000202.8(IDS):c.1060_1071del (p.Ala354_Val357del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 281,
+  "pos_end": 291,
+  "title": "NM_000202.8(IDS):c.841_873del (p.Ile281_Asp291del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 276,
+  "pos_end": 278,
+  "title": "NM_000202.8(IDS):c.826_834del (p.Val276_Ala278del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "I43del",
+  "pos_start": 43,
+  "pos_end": 43,
+  "title": "NM_000202.8(IDS):c.124ATC[1] (p.Ile43del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 226,
+  "pos_end": 227,
+  "title": "NM_000202.8(IDS):c.676_678dup (p.His226_Lys227insHis)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 201,
+  "pos_end": 204,
+  "title": "NM_000202.8(IDS):c.597_608del (p.Ser201_Gln204del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 161,
+  "pos_end": 162,
+  "title": "NM_000202.8(IDS):c.481_486del (p.Ser161_Ser162del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 150,
+  "pos_end": 157,
+  "title": "NM_000202.8(IDS):c.448_471del (p.Pro150_Pro157del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "T118del, T28del",
+  "pos_start": 118,
+  "pos_end": 118,
+  "title": "NM_000202.8(IDS):c.350CCA[1] (p.Thr118del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "Y108del, Y18del",
+  "pos_start": 108,
+  "pos_end": 108,
+  "title": "NM_000202.8(IDS):c.323_325del (p.Tyr108del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "S107del, S17del",
+  "pos_start": 107,
+  "pos_end": 107,
+  "title": "NM_000202.8(IDS):c.320_322del (p.Ser107del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "R96del",
+  "pos_start": 96,
+  "pos_end": 96,
+  "title": "NM_000202.8(IDS):c.285_287del (p.Arg96del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 328,
+  "pos_end": 332,
+  "title": "NM_000202.8(IDS):c.982_996del (p.Ile328_Thr332del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 476,
+  "pos_end": 479,
+  "title": "NM_000202.8(IDS):c.1426_1437del (p.Asn476_Lys479del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "L41del",
+  "pos_start": 41,
+  "pos_end": 41,
+  "title": "NM_000202.8(IDS):c.117TCT[1] (p.Leu41del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "H159del, H69del",
+  "pos_start": 159,
+  "pos_end": 159,
+  "title": "NM_000202.8(IDS):c.473ATC[1] (p.His159del)"
+ },
+ {
+  "gene": "IDS",
+  "label": "pathogenic",
+  "protein_change": "S117del, S27del",
+  "pos_start": 117,
+  "pos_end": 117,
+  "title": "NM_000202.8(IDS):c.349_351del (p.Ser117del)"
+ },
+ {
+  "gene": "HEXB",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 517,
+  "pos_end": 518,
+  "title": "NM_000521.4(HEXB):c.1529_1550dup (p.Lys517_Asp518insTer)"
+ },
+ {
+  "gene": "HEXB",
+  "label": "pathogenic",
+  "protein_change": "I219del",
+  "pos_start": 219,
+  "pos_end": 219,
+  "title": "NM_000521.4(HEXB):c.652ATT[1] (p.Ile219del)"
+ },
+ {
+  "gene": "GLB1",
+  "label": "pathogenic",
+  "protein_change": "L143del, L221del, P102del, L173del",
+  "pos_start": 173,
+  "pos_end": 173,
+  "title": "NM_000404.4(GLB1):c.514CTC[1] (p.Leu173del)"
+ },
+ {
+  "gene": "GLB1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 497,
+  "pos_end": 498,
+  "title": "NM_000404.4(GLB1):c.1491_1492insTTTAAATTTATTTTATTGATAATTCTTGGGTGTTTCTCACAGAGGGGGATTTGGCAGGGTCATGGGACNNNNNNNNNNTTTTATTTTTTGAGACGGAGTCTTGCTCTGTTGTCTGGGTGGAGTGCAGTGGTGCAATCTCGGCTCACTGCAACCAGGGTTTGGTTTCTT (p.Ser497_Asn498insPheLysPheIleLeuLeuIleIleLeuGlyCysPheSerGlnArgGlyIleTrpGlnGlyHisGlyThrXaaXaaXaaPheTyrPheLeuArgArgSerLeuAlaLeuLeuSerGlyTrpSerAlaValValGlnSerArgLeuThrAlaThrArgValTrpPheLeu)"
+ },
+ {
+  "gene": "GLB1",
+  "label": "pathogenic",
+  "protein_change": "L195del, L147del, L117del",
+  "pos_start": 147,
+  "pos_end": 147,
+  "title": "NM_000404.4(GLB1):c.435TCT[1] (p.Leu147del)"
+ },
+ {
+  "gene": "GLB1",
+  "label": "pathogenic",
+  "protein_change": "N460del, N538del, N359del, N490del",
+  "pos_start": 490,
+  "pos_end": 490,
+  "title": "NM_000404.4(GLB1):c.1468_1470del (p.Asn490del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1262,
+  "pos_end": 1265,
+  "title": "NM_000256.3(MYBPC3):c.3784_3795del (p.Ala1262_Glu1265del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 567,
+  "pos_end": 568,
+  "title": "NM_000256.3(MYBPC3):c.1701delinsACACCTTTGAAT (p.Glu567_Val568insHisLeuTer)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 904,
+  "pos_end": 912,
+  "title": "NM_000256.3(MYBPC3):c.2711_2737del (p.Tyr904_Gly912del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 606,
+  "pos_end": 614,
+  "title": "NM_000256.3(MYBPC3):c.1816_1842del (p.Val606_Tyr614del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "K505del",
+  "pos_start": 505,
+  "pos_end": 505,
+  "title": "NM_000256.3(MYBPC3):c.1510AAG[1] (p.Lys505del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "T1256del",
+  "pos_start": 1256,
+  "pos_end": 1256,
+  "title": "NM_000256.3(MYBPC3):c.3764CCA[1] (p.Thr1256del)"
+ },
+ {
+  "gene": "MYBPC3",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1248,
+  "pos_end": 1253,
+  "title": "NM_000256.3(MYBPC3):c.3742_3759dup (p.Gly1248_Cys1253dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 433,
+  "pos_end": 434,
+  "title": "NM_000527.5(LDLR):c.1299_1304del (p.Asp433_Thr434del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 222,
+  "pos_end": 224,
+  "title": "NM_000527.5(LDLR):c.664_672del (p.Cys222_Asp224del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 269,
+  "pos_end": 271,
+  "title": "NM_000527.5(LDLR):c.805_813del (p.Gly269_Val271del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 468,
+  "pos_end": 469,
+  "title": "NM_000527.5(LDLR):c.1402_1407del (p.Val468_Ile469del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "N647del, N784del, N825del, N657del",
+  "pos_start": 825,
+  "pos_end": 825,
+  "title": "NM_000527.5(LDLR):c.2473_2475del (p.Asn825del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "D224del, D183del",
+  "pos_start": 224,
+  "pos_end": 224,
+  "title": "NM_000527.5(LDLR):c.670_672del (p.Asp224del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 820,
+  "pos_end": 821,
+  "title": "NM_000527.5(LDLR):c.2459_2460insTGATGAGGATGGACAGAGAAGGTCTCTGATAAGATTTGTTTCTTTTGCCTCTCCCCTCTCCCCTCTCCCCNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAACATCAACAG (p.Ser820_Ile821insAspGluAspGlyGlnArgArgSerLeuIleArgPheValSerPheAlaSerProLeuSerProLeuProXaaXaaXaaXaaLysLysLysLysLysLysLysLysLysLysLysLysAsnIleAsnSer)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 226,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.665_679dup (p.Ser226_Asp227insGlyLysAspLysSer)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 217,
+  "pos_end": 222,
+  "title": "NM_000527.5(LDLR):c.648_665del (p.Asp217_Cys222del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 223,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.667_681del (p.Lys223_Asp227del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 821,
+  "pos_end": 822,
+  "title": "NM_000527.5(LDLR):c.2462_2463insTGGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGAGGCGGGTGGATCATGAGGTCAGGAGATCGAGACCATCCTGGCTAACAAGGTGAAACCCCGTCTCTACTAAAAATACAAAAAAAATTAGCCGGGCGCGGTGGCGGGCGCCTGTAGTCCCAGCTACTCGGGAGGCTGAGGCAGGAGAATGGCGTGAACCCGGGAAGCGGAGCTTGCAGTGAGCCGAGATTGCGCCACTGCAGTCCGCAGTCCCGCCTGGGCGACAGAGCGAGACTCCATCTCAAAAAAAAAATAATAATAAAAGAACATCAACAGCAT (p.Ile821_Asn822insGlyArgAlaArgTrpLeuThrProValIleProAlaLeuTrpGluAlaGluAlaGlyGlySerTer)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "C184del, C225del, C311del, C352del",
+  "pos_start": 352,
+  "pos_end": 352,
+  "title": "NM_000527.5(LDLR):c.1054_1056del (p.Cys352del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "C116del, C157del, C243del, C284del",
+  "pos_start": 284,
+  "pos_end": 284,
+  "title": "NM_000527.5(LDLR):c.850_852del (p.Cys284del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 224,
+  "pos_end": 225,
+  "title": "NM_000527.5(LDLR):c.670_675dup (p.Asp224_Lys225dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 326,
+  "pos_end": 329,
+  "title": "NM_000527.5(LDLR):c.975_986del (p.Ser326_Cys329del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "C82del",
+  "pos_start": 82,
+  "pos_end": 82,
+  "title": "NM_000527.5(LDLR):c.244_246del (p.Cys82del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 337,
+  "pos_end": 341,
+  "title": "NM_000527.5(LDLR):c.1011_1025del (p.Glu337_Pro341del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 227,
+  "pos_end": 228,
+  "title": "NM_000527.5(LDLR):c.681_682insTCAGGGAAACCCGACTGC (p.Asp227_Glu228insSerGlyLysProAspCys)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 224,
+  "pos_end": 228,
+  "title": "NM_000527.5(LDLR):c.672_686del (p.Asp224_Glu228del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 121,
+  "pos_end": 125,
+  "title": "NM_000527.5(LDLR):c.362_376del (p.Cys121_Gln125del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 590,
+  "pos_end": 591,
+  "title": "NM_000527.5(LDLR):c.1769_1774del (p.Val590_Asn591del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 220,
+  "pos_end": 221,
+  "title": "NM_000527.5(LDLR):c.658_663del (p.Pro220_Asp221del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 24,
+  "pos_end": 64,
+  "title": "NM_000527.5(LDLR):c.70_192del (p.Gly24_Leu64del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 36,
+  "pos_end": 37,
+  "title": "NM_000527.5(LDLR):c.105_110del (p.Asp36_Gly37del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 775,
+  "pos_end": 784,
+  "title": "NM_000527.5(LDLR):c.2323_2352del (p.Val775_Pro784del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 610,
+  "pos_end": 613,
+  "title": "NM_000527.5(LDLR):c.1829_1840dup (p.Ser610_Val613dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 579,
+  "pos_end": 580,
+  "title": "NM_000527.5(LDLR):c.1738_1739insTGT (p.Asp579_Ser580insLeu)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "V524del, V356del, V397del, V483del",
+  "pos_start": 524,
+  "pos_end": 524,
+  "title": "NM_000527.5(LDLR):c.1568TGG[1] (p.Val524del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 228,
+  "pos_end": 231,
+  "title": "NM_000527.5(LDLR):c.683_694del (p.Glu228_Cys231del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 222,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.664_681del (p.Cys222_Asp227del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 148,
+  "pos_end": 168,
+  "title": "NM_000527.5(LDLR):c.442_504del (p.Cys148_Asp168del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 207,
+  "pos_end": 213,
+  "title": "NM_000527.5(LDLR):c.618_638del (p.Gly207_Ser213del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 798,
+  "pos_end": 800,
+  "title": "NM_000527.5(LDLR):c.2392_2400del (p.Leu798_Val800del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 678,
+  "pos_end": 681,
+  "title": "NM_000527.5(LDLR):c.2033_2044del (p.Gln678_Cys681del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "I624del, I456del, I497del, I583del",
+  "pos_start": 624,
+  "pos_end": 624,
+  "title": "NM_000527.5(LDLR):c.1868TCA[1] (p.Ile624del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 618,
+  "pos_end": 621,
+  "title": "NM_000527.5(LDLR):c.1853_1864del (p.Val618_Thr621del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "S610del, S442del, S483del, S569del",
+  "pos_start": 610,
+  "pos_end": 610,
+  "title": "NM_000527.5(LDLR):c.1829_1831del (p.Ser610del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 577,
+  "pos_end": 579,
+  "title": "NM_000527.5(LDLR):c.1730_1738del (p.Trp577_Asp579del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 531,
+  "pos_end": 542,
+  "title": "NM_000527.5(LDLR):c.1592_1627del (p.Met531_Ile542del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 523,
+  "pos_end": 525,
+  "title": "NM_000527.5(LDLR):c.1567_1575del (p.Val523_Asp525del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 473,
+  "pos_end": 477,
+  "title": "NM_000527.5(LDLR):c.1417_1431del (p.Ile473_Asp477del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "D433del, D265del, D392del, D306del",
+  "pos_start": 433,
+  "pos_end": 433,
+  "title": "NM_000527.5(LDLR):c.1296_1298del (p.Asp433del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "F403del, F276del, F235del, F362del",
+  "pos_start": 403,
+  "pos_end": 403,
+  "title": "NM_000527.5(LDLR):c.1204TTC[1] (p.Phe403del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 400,
+  "pos_end": 402,
+  "title": "NM_000527.5(LDLR):c.1199_1207del (p.Tyr400_Phe402del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 384,
+  "pos_end": 386,
+  "title": "NM_000527.5(LDLR):c.1151_1159del (p.Gln384_Asp386del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 357,
+  "pos_end": 362,
+  "title": "NM_000527.5(LDLR):c.1069_1086dup (p.Glu357_Asp362dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 337,
+  "pos_end": 344,
+  "title": "NM_000527.5(LDLR):c.1009_1032del (p.Glu337_Phe344del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "N322del, N281del, N154del, N195del",
+  "pos_start": 322,
+  "pos_end": 322,
+  "title": "NM_000527.5(LDLR):c.961AAC[1] (p.Asn322del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 236,
+  "pos_end": 264,
+  "title": "NM_000527.5(LDLR):c.705_791del (p.Cys236_Met264del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "D227del, D186del",
+  "pos_start": 227,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.681_683del (p.Asp227del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 226,
+  "pos_end": 228,
+  "title": "NM_000527.5(LDLR):c.676_684dup (p.Ser226_Glu228dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 225,
+  "pos_end": 229,
+  "title": "NM_000527.5(LDLR):c.675_689del (p.Lys225_Glu229del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 225,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.673_681dup (p.Lys225_Asp227dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 224,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.672_683dup (p.Asp224_Asp227dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 226,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.669_680dup (p.Ser226_Asp227insGluAspLysSer)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 223,
+  "pos_end": 231,
+  "title": "NM_000527.5(LDLR):c.667_693del (p.Lys223_Cys231del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 221,
+  "pos_end": 227,
+  "title": "NM_000527.5(LDLR):c.663_683dup (p.Asp221_Asp227dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "G219del, G178del",
+  "pos_start": 219,
+  "pos_end": 219,
+  "title": "NM_000527.5(LDLR):c.655_657del (p.Gly219del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 217,
+  "pos_end": 219,
+  "title": "NM_000527.5(LDLR):c.648_656del (p.Asp217_Gly219del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 214,
+  "pos_end": 215,
+  "title": "NM_000527.5(LDLR):c.643_644insATCCACTCAGCTGGC (p.Trp214_Arg215insHisProLeuSerTrp)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 207,
+  "pos_end": 213,
+  "title": "NM_000527.5(LDLR):c.619_639del (p.Gly207_Ser213del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 175,
+  "pos_end": 178,
+  "title": "NM_000527.5(LDLR):c.525_536del (p.Asp175_Asp178del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 173,
+  "pos_end": 175,
+  "title": "NM_000527.5(LDLR):c.516_524dup (p.Cys173_Asp175dup)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "A151del, A110del",
+  "pos_start": 151,
+  "pos_end": 151,
+  "title": "NM_000527.5(LDLR):c.451_453del (p.Ala151del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 116,
+  "pos_end": 122,
+  "title": "NM_000527.5(LDLR):c.347_367del (p.Cys116_Ile122del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 106,
+  "pos_end": 112,
+  "title": "NM_000527.5(LDLR):c.316_336del (p.Pro106_Asp112del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 47,
+  "pos_end": 48,
+  "title": "NM_000527.5(LDLR):c.139_144del (p.Asp47_Gly48del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 309,
+  "pos_end": 310,
+  "title": "NM_000527.5(LDLR):c.908_926dup (p.Pro309_Ile310insGlyLeuValArgTer)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "G219del, G178del",
+  "pos_start": 219,
+  "pos_end": 219,
+  "title": "NM_000527.5(LDLR):c.651TGG[1] (p.Gly219del)"
+ },
+ {
+  "gene": "LDLR",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 227,
+  "pos_end": 228,
+  "title": "NM_000527.4(LDLR):c.664_681dup18 (p.Asp227_Glu228insCysLysAspLysSerAsp)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 366,
+  "pos_end": 368,
+  "title": "NM_001165963.4(SCN1A):c.1095_1103del (p.Asp366_Phe368del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "N1349del, N564del, N1367del, N1350del, N1366del, N1378del",
+  "pos_start": 1378,
+  "pos_end": 1378,
+  "title": "NM_001165963.4(SCN1A):c.4133_4135del (p.Asn1378del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1486,
+  "pos_end": 1487,
+  "title": "NM_001165963.4(SCN1A):c.4455_4460del (p.Phe1486_Asn1487del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "E181del",
+  "pos_start": 181,
+  "pos_end": 181,
+  "title": "NM_001165963.4(SCN1A):c.540AGA[1] (p.Glu181del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "K246del",
+  "pos_start": 246,
+  "pos_end": 246,
+  "title": "NM_001165963.4(SCN1A):c.733AAG[1] (p.Lys246del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 975,
+  "pos_end": 977,
+  "title": "NM_001165963.4(SCN1A):c.2923_2931del (p.Val975_Val977del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 782,
+  "pos_end": 795,
+  "title": "NM_001165963.4(SCN1A):c.2344_2385del (p.Thr782_His795del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1525,
+  "pos_end": 1527,
+  "title": "NM_001165963.4(SCN1A):c.4573_4581del (p.Arg1525_Gly1527del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "T18del",
+  "pos_start": 18,
+  "pos_end": 18,
+  "title": "NM_001165963.4(SCN1A):c.53_55del (p.Thr18del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "F827del, F24del, F809del, F838del, F810del, F826del",
+  "pos_start": 838,
+  "pos_end": 838,
+  "title": "NM_001165963.4(SCN1A):c.2512_2514del (p.Phe838del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "M400del",
+  "pos_start": 400,
+  "pos_end": 400,
+  "title": "NM_001165963.4(SCN1A):c.1200_1202del (p.Met400del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1725,
+  "pos_end": 1726,
+  "title": "NM_001165963.4(SCN1A):c.5174_5179del (p.Gly1725_Trp1726del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "V960del, V971del, V157del, V942del, V943del, V959del",
+  "pos_start": 971,
+  "pos_end": 971,
+  "title": "NM_001165963.4(SCN1A):c.2911_2913del (p.Val971del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "F403del",
+  "pos_start": 403,
+  "pos_end": 403,
+  "title": "NM_001165963.4(SCN1A):c.1203_1205del (p.Phe403del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1808,
+  "pos_end": 1810,
+  "title": "NM_001165963.4(SCN1A):c.5422_5430del (p.Phe1808_Glu1810del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1457,
+  "pos_end": 1458,
+  "title": "NM_001165963.4(SCN1A):c.4371_4372insGAGGAAAATCGCTTCAACCTGGGAGGCAGAGGTTGCAGTGAGCCGAGATTGCACCACTGCACTCCACCCAGACNNNNNNNNNNAAAAAAAAAAAAAAAAAAAAAAGAAAGTCTG (p.Leu1457_Tyr1458insGluGluAsnArgPheAsnLeuGlyGlyArgGlyCysSerGluProArgLeuHisHisCysThrProProArgXaaXaaXaaXaaLysLysLysLysLysLysLysGluSerLeu)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "F1737del, F1738del, F1754del, F1766del, F1755del, F952del",
+  "pos_start": 1766,
+  "pos_end": 1766,
+  "title": "NM_001165963.4(SCN1A):c.5296_5298del (p.Phe1766del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "M379del",
+  "pos_start": 379,
+  "pos_end": 379,
+  "title": "NM_001165963.4(SCN1A):c.1134_1136del (p.Met379del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1257,
+  "pos_end": 1258,
+  "title": "NM_001165963.4(SCN1A):c.3769_3774del (p.Lys1257_Val1258del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "F1260del, F1261del, F1277del, F1278del, F1289del, F475del",
+  "pos_start": 1289,
+  "pos_end": 1289,
+  "title": "NM_001165963.4(SCN1A):c.3864CTT[1] (p.Phe1289del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "A104del",
+  "pos_start": 104,
+  "pos_end": 104,
+  "title": "NM_001165963.4(SCN1A):c.310_312del (p.Ala104del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1338,
+  "pos_end": 1339,
+  "title": "NM_001165963.4(SCN1A):c.4013_4015dup (p.Asn1338_Ala1339insAsp)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "T1909del, T1898del, T1880del, T1095del, T1881del, T1897del",
+  "pos_start": 1909,
+  "pos_end": 1909,
+  "title": "NM_001165963.4(SCN1A):c.5719ACT[2] (p.Thr1909del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 72,
+  "pos_end": 72,
+  "title": "NM_001165963.4(SCN1A):c.214_216dup (p.Met72dup)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1318,
+  "pos_end": 1325,
+  "title": "NM_001165963.4(SCN1A):c.3952_3975del (p.Leu1318_Arg1325del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "Y325del",
+  "pos_start": 325,
+  "pos_end": 325,
+  "title": "NM_001165963.4(SCN1A):c.971ATT[1] (p.Tyr325del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 58,
+  "pos_end": 61,
+  "title": "NM_001165963.4(SCN1A):c.172_183del (p.Gly58_Leu61del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1835,
+  "pos_end": 1837,
+  "title": "NM_001165963.4(SCN1A):c.5504_5512del (p.Leu1835_Pro1837del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1674,
+  "pos_end": 1675,
+  "title": "NM_001165963.4(SCN1A):c.5020_5025del (p.Gly1674_Leu1675del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 896,
+  "pos_end": 898,
+  "title": "NM_001165963.4(SCN1A):c.2686_2694del (p.Val896_Ala898del)"
+ },
+ {
+  "gene": "SCN1A",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 160,
+  "pos_end": 202,
+  "title": "NM_001165963.4(SCN1A):c.474_602del (p.Thr160_Tyr202del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 362,
+  "pos_end": 363,
+  "title": "NM_000218.3(KCNQ1):c.1077_1088dup (p.Lys362_His363insGlnArgGlnLys)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 241,
+  "pos_end": 242,
+  "title": "NM_000218.3(KCNQ1):c.721_726del (p.Val241_Asp242del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 359,
+  "pos_end": 362,
+  "title": "NM_000218.3(KCNQ1):c.1077_1088del (p.Gln359_Lys362del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 272,
+  "pos_end": 273,
+  "title": "NM_000218.3(KCNQ1):c.813_818del (p.Gly272_Leu273del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "T185del, T312del, T222del, T164del",
+  "pos_start": 312,
+  "pos_end": 312,
+  "title": "NM_000218.3(KCNQ1):c.932CCA[1] (p.Thr312del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "F167del, F40del, F77del",
+  "pos_start": 167,
+  "pos_end": 167,
+  "title": "NM_000218.3(KCNQ1):c.496TTC[1] (p.Phe167del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "S277del, S150del, S187del",
+  "pos_start": 277,
+  "pos_end": 277,
+  "title": "NM_000218.3(KCNQ1):c.825CTC[1] (p.Ser277del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "F148del, F275del, F185del",
+  "pos_start": 275,
+  "pos_end": 275,
+  "title": "NM_000218.3(KCNQ1):c.821TCT[1] (p.Phe275del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "H487del, H614del, H524del, H118del, H434del, H582del",
+  "pos_start": 614,
+  "pos_end": 614,
+  "title": "NM_000218.3(KCNQ1):c.1842_1844del (p.His614del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "F340del, F213del, F192del, F250del",
+  "pos_start": 340,
+  "pos_end": 340,
+  "title": "NM_000218.3(KCNQ1):c.1018_1020del (p.Phe340del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "pathogenic",
+  "protein_change": "F340del, F213del, F192del, F250del",
+  "pos_start": 340,
+  "pos_end": 340,
+  "title": "NM_000218.3(KCNQ1):c.1014CTT[1] (p.Phe340del)"
+ },
+ {
+  "gene": "KCNQ1",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 54,
+  "pos_end": 56,
+  "title": "NM_000218.3(KCNQ1):c.160_168dup (p.Ile54_Pro56dup)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "F155del",
+  "pos_start": 155,
+  "pos_end": 155,
+  "title": "NM_000257.4(MYH7):c.461TCT[1] (p.Phe155del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "E328del",
+  "pos_start": 328,
+  "pos_end": 328,
+  "title": "NM_000257.4(MYH7):c.979GAG[1] (p.Glu328del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1271,
+  "pos_end": 1274,
+  "title": "NM_000257.4(MYH7):c.3812_3823del (p.Asn1271_Thr1274del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "E1582del",
+  "pos_start": 1582,
+  "pos_end": 1582,
+  "title": "NM_000257.4(MYH7):c.4741GAG[1] (p.Glu1582del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "I1724del",
+  "pos_start": 1724,
+  "pos_end": 1724,
+  "title": "NM_000257.4(MYH7):c.5168TCA[1] (p.Ile1724del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "K1617del",
+  "pos_start": 1617,
+  "pos_end": 1617,
+  "title": "NM_000257.4(MYH7):c.4844AGA[2] (p.Lys1617del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "L1301del",
+  "pos_start": 1301,
+  "pos_end": 1301,
+  "title": "NM_000257.4(MYH7):c.3901_3903del (p.Leu1301del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "L1793del",
+  "pos_start": 1793,
+  "pos_end": 1793,
+  "title": "NM_000257.4(MYH7):c.5378_5380del (p.Leu1793del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1729,
+  "pos_end": 1729,
+  "title": "NM_000257.4(MYH7):c.5177AGA[5] (p.Lys1729dup)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "E931del",
+  "pos_start": 931,
+  "pos_end": 931,
+  "title": "NM_000257.4(MYH7):c.2785GAG[2] (p.Glu931del)"
+ },
+ {
+  "gene": "MYH7",
+  "label": "pathogenic",
+  "protein_change": "K847del",
+  "pos_start": 847,
+  "pos_end": 847,
+  "title": "NM_000257.4(MYH7):c.2539_2541del (p.Lys847del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "E273del",
+  "pos_start": 273,
+  "pos_end": 273,
+  "title": "NM_000531.6(OTC):c.810AGA[1] (p.Glu273del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "E310del",
+  "pos_start": 310,
+  "pos_end": 310,
+  "title": "NM_000531.6(OTC):c.926AAG[1] (p.Glu310del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "E314del",
+  "pos_start": 314,
+  "pos_end": 314,
+  "title": "NM_000531.6(OTC):c.941_943del (p.Glu314del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "E273del",
+  "pos_start": 273,
+  "pos_end": 273,
+  "title": "NM_000531.6(OTC):c.814GAG[1] (p.Glu273del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 178,
+  "pos_end": 179,
+  "title": "NM_000531.6(OTC):c.532_537del (p.Thr178_Leu179del)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 131,
+  "pos_end": 131,
+  "title": "NM_000531.6(OTC):c.390_392dup (p.Leu131dup)"
+ },
+ {
+  "gene": "OTC",
+  "label": "pathogenic",
+  "protein_change": "L82del",
+  "pos_start": 82,
+  "pos_end": 82,
+  "title": "NM_000531.6(OTC):c.243_245del (p.Leu82del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 270,
+  "pos_end": 273,
+  "title": "NM_000277.3(PAH):c.809_820del (p.Arg270_Ser273del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "E183del",
+  "pos_start": 183,
+  "pos_end": 183,
+  "title": "NM_000277.3(PAH):c.540GGA[1] (p.Glu183del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "K42del",
+  "pos_start": 42,
+  "pos_end": 42,
+  "title": "NM_000277.3(PAH):c.124_126del (p.Lys42del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "benign",
+  "protein_change": "",
+  "pos_start": 59,
+  "pos_end": 62,
+  "title": "NM_004316.4(ASCL1):c.151CAG[8] (p.Gln59_Gln62del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "F39del",
+  "pos_start": 39,
+  "pos_end": 39,
+  "title": "NM_000277.3(PAH):c.113TCT[1] (p.Phe39del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "T323del",
+  "pos_start": 323,
+  "pos_end": 323,
+  "title": "NM_000277.3(PAH):c.968_970del (p.Thr323del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "S70del",
+  "pos_start": 70,
+  "pos_end": 70,
+  "title": "NM_000277.3(PAH):c.208_210del (p.Ser70del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "F55del",
+  "pos_start": 55,
+  "pos_end": 55,
+  "title": "NM_000277.3(PAH):c.163_165del (p.Phe55del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "E44del",
+  "pos_start": 44,
+  "pos_end": 44,
+  "title": "NM_000277.3(PAH):c.125AAG[2] (p.Glu44del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 365,
+  "pos_end": 369,
+  "title": "NM_000277.3(PAH):c.1092_1106del (p.Leu365_Leu369del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "I95del",
+  "pos_start": 95,
+  "pos_end": 95,
+  "title": "NM_000277.3(PAH):c.281TCA[1] (p.Ile95del)"
+ },
+ {
+  "gene": "PAH",
+  "label": "pathogenic",
+  "protein_change": "L365del",
+  "pos_start": 365,
+  "pos_end": 365,
+  "title": "NM_000277.3(PAH):c.1092_1094del (p.Leu365del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "I303del, I344del",
+  "pos_start": 303,
+  "pos_end": 303,
+  "title": "NM_000169.3(GLA):c.908_910del (p.Ile303del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 401,
+  "pos_end": 402,
+  "title": "NM_000169.3(GLA):c.1197_1202dup (p.Ser401_Arg402insThrSer)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 367,
+  "pos_end": 368,
+  "title": "NM_000169.3(GLA):c.1093_1101dup (p.Ile367_Ala368insTyrThrIle)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 247,
+  "pos_end": 248,
+  "title": "NM_000169.3(GLA):c.734_742dup (p.Ser247_Phe248insTrpThrSer)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 382,
+  "pos_end": 383,
+  "title": "NM_000169.3(GLA):c.1134_1145dup (p.Cys382_Phe383insAsnProAlaCys)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "L388del, L429del",
+  "pos_start": 388,
+  "pos_end": 388,
+  "title": "NM_000169.3(GLA):c.1160TCC[1] (p.Leu388del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 375,
+  "pos_end": 376,
+  "title": "NM_000169.3(GLA):c.1124_1129del (p.Gly375_Val376del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "G361del, G402del",
+  "pos_start": 361,
+  "pos_end": 361,
+  "title": "NM_000169.3(GLA):c.1077TGG[1] (p.Gly361del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 345,
+  "pos_end": 353,
+  "title": "NM_000169.3(GLA):c.1032_1058del (p.Ser345_Met353del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 316,
+  "pos_end": 322,
+  "title": "NM_000169.3(GLA):c.946_966del (p.Val316_Asp322del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "I239del, I280del",
+  "pos_start": 239,
+  "pos_end": 239,
+  "title": "NM_000169.3(GLA):c.716_718del (p.Ile239del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 207,
+  "pos_end": 209,
+  "title": "NM_000169.3(GLA):c.618_627delinsA (p.Tyr207_Trp209del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 394,
+  "pos_end": 395,
+  "title": "NM_000169.3(GLA):c.1181_1183dup (p.Leu394_Gly395insVal)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 352,
+  "pos_end": 353,
+  "title": "NM_000169.3(GLA):c.1055_1057dup (p.Ala352_Met353insThr)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 188,
+  "pos_end": 189,
+  "title": "NM_000169.3(GLA):c.559_564dup (p.Ser188_Leu189insMetSer)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 49,
+  "pos_end": 50,
+  "title": "NM_000169.3(GLA):c.147_148insCCC (p.Arg49_Phe50insPro)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "D153del, D194del",
+  "pos_start": 153,
+  "pos_end": 153,
+  "title": "NM_000169.3(GLA):c.457_459del (p.Asp153del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 148,
+  "pos_end": 150,
+  "title": "NM_000169.3(GLA):c.442_450del (p.Ser148_Gly150del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 87,
+  "pos_end": 92,
+  "title": "NM_000169.3(GLA):c.261_278del (p.Glu87_Asp92del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 20,
+  "pos_end": 24,
+  "title": "NM_000169.3(GLA):c.59_73del (p.Ala20_Trp24del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 12,
+  "pos_end": 19,
+  "title": "NM_000169.3(GLA):c.34_57del (p.Cys12_Leu19del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 12,
+  "pos_end": 14,
+  "title": "NM_000169.3(GLA):c.34_42del (p.Cys12_Leu14del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "Q280del, Q321del",
+  "pos_start": 280,
+  "pos_end": 280,
+  "title": "NM_000169.3(GLA):c.837_839del (p.Gln280del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 113,
+  "pos_end": 118,
+  "title": "NM_000169.3(GLA):c.337_354del (p.Phe113_Arg118del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "D234del, D275del",
+  "pos_start": 234,
+  "pos_end": 234,
+  "title": "NM_000169.3(GLA):c.697GAT[1] (p.Asp234del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 355,
+  "pos_end": 359,
+  "title": "NM_000169.3(GLA):c.1062_1076del (p.Asn355_Ile359del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 205,
+  "pos_end": 207,
+  "title": "NM_000169.3(GLA):c.613_621del (p.Pro205_Tyr207del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "E358del, E399del",
+  "pos_start": 358,
+  "pos_end": 358,
+  "title": "NM_000169.3(GLA):c.1072_1074del (p.Glu358del)"
+ },
+ {
+  "gene": "GLA",
+  "label": "pathogenic",
+  "protein_change": "R404del, R445del",
+  "pos_start": 404,
+  "pos_end": 404,
+  "title": "NM_000169.3(GLA):c.1209AAG[1] (p.Arg404del)"
+ },
+ {
+  "gene": "HEXA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 367,
+  "pos_end": 370,
+  "title": "NM_000520.6(HEXA):c.1100_1111del (p.Gly367_Tyr370del)"
+ },
+ {
+  "gene": "HEXA",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 347,
+  "pos_end": 352,
+  "title": "NM_000520.6(HEXA):c.1039_1056del (p.Asp347_Glu352del)"
+ },
+ {
+  "gene": "HEXA",
+  "label": "pathogenic",
+  "protein_change": "F305del, F316del",
+  "pos_start": 305,
+  "pos_end": 305,
+  "title": "NM_000520.6(HEXA):c.912CTT[1] (p.Phe305del)"
+ },
+ {
+  "gene": "HEXA",
+  "label": "pathogenic",
+  "protein_change": "G321del, G332del",
+  "pos_start": 321,
+  "pos_end": 321,
+  "title": "NM_000520.6(HEXA):c.959GAG[1] (p.Gly321del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "D1097del",
+  "pos_start": 1097,
+  "pos_end": 1097,
+  "title": "NM_000271.5(NPC1):c.3286GAC[1] (p.Asp1097del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 611,
+  "pos_end": 612,
+  "title": "NM_000271.5(NPC1):c.1831_1836del (p.Asp611_Glu612del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1,
+  "pos_end": 6,
+  "title": "NM_000271.5(NPC1):c.-5_16del (p.Met1_Leu6del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "N916del",
+  "pos_start": 916,
+  "pos_end": 916,
+  "title": "NM_000271.5(NPC1):c.2746_2748del (p.Asn916del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "F760del",
+  "pos_start": 760,
+  "pos_end": 760,
+  "title": "NM_000271.5(NPC1):c.2279_2281del (p.Phe760del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "F504del",
+  "pos_start": 504,
+  "pos_end": 504,
+  "title": "NM_000271.5(NPC1):c.1510_1512del (p.Phe504del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 268,
+  "pos_end": 269,
+  "title": "NM_000271.5(NPC1):c.803_805dup (p.Met268_Tyr269insLeu)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "I1095del",
+  "pos_start": 1095,
+  "pos_end": 1095,
+  "title": "NM_000271.5(NPC1):c.3279CAT[1] (p.Ile1095del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "I1052del",
+  "pos_start": 1052,
+  "pos_end": 1052,
+  "title": "NM_000271.5(NPC1):c.3154_3156del (p.Ile1052del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "Y594del",
+  "pos_start": 594,
+  "pos_end": 594,
+  "title": "NM_000271.5(NPC1):c.1780_1782del (p.Tyr594del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 485,
+  "pos_end": 486,
+  "title": "NM_000271.5(NPC1):c.1454_1459del (p.Leu485_Asn486del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1154,
+  "pos_end": 1157,
+  "title": "NM_000271.5(NPC1):c.3460_3471del (p.Leu1154_Leu1157del)"
+ },
+ {
+  "gene": "NPC1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 38,
+  "pos_end": 40,
+  "title": "NM_000271.5(NPC1):c.114_122del (p.Lys38_Tyr40del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1252,
+  "pos_end": 1258,
+  "title": "NM_000088.4(COL1A1):c.3754_3774del (p.Arg1252_Thr1258del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1463,
+  "pos_end": 1464,
+  "title": "NM_000088.4(COL1A1):c.4369_4389dup (p.Phe1463_Leu1464insAspValGlyProValCysPhe)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "G839del",
+  "pos_start": 839,
+  "pos_end": 839,
+  "title": "NM_000088.4(COL1A1):c.2515_2517del (p.Gly839del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 596,
+  "pos_end": 599,
+  "title": "NM_000088.4(COL1A1):c.1787_1798del (p.Gly596_Gly599del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "V856del",
+  "pos_start": 856,
+  "pos_end": 856,
+  "title": "NM_000088.4(COL1A1):c.2567_2569del (p.Val856del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 63,
+  "pos_end": 64,
+  "title": "NM_000088.4(COL1A1):c.179TCTGCG[3] (p.Cys63_Asp64insValCys)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 340,
+  "pos_end": 342,
+  "title": "NM_000088.4(COL1A1):c.1011_1019del (p.Ala340_Pro342del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1219,
+  "pos_end": 1221,
+  "title": "NM_000088.4(COL1A1):c.3654_3662del (p.Asp1219_Ala1221del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 259,
+  "pos_end": 262,
+  "title": "NM_000088.4(COL1A1):c.774_785del (p.Ala259_Pro262del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 337,
+  "pos_end": 339,
+  "title": "NM_000088.4(COL1A1):c.1005_1013del (p.Thr337_Pro339del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 930,
+  "pos_end": 931,
+  "title": "NM_000088.4(COL1A1):c.2781_2789dup (p.Pro930_Ala931insProGlyPro)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1116,
+  "pos_end": 1121,
+  "title": "NM_000088.4(COL1A1):c.3347_3364del (p.Leu1116_Gly1121del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 649,
+  "pos_end": 651,
+  "title": "NM_000088.4(COL1A1):c.1945_1953del (p.Ala649_Pro651del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 828,
+  "pos_end": 836,
+  "title": "NM_000088.4(COL1A1):c.2484_2510dup (p.Glu828_Gly836dup)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 22,
+  "pos_end": 23,
+  "title": "NM_000088.4(COL1A1):c.65_70del (p.Gly22_Gln23del)"
+ },
+ {
+  "gene": "COL1A1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1055,
+  "pos_end": 1056,
+  "title": "NM_000088.4(COL1A1):c.3141TCCTGGTGC[3] (p.Gly1055_Pro1056insAlaProGly)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 776,
+  "pos_end": 777,
+  "title": "NM_000089.4(COL1A2):c.2326_2331del (p.Ser776_Arg777del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 517,
+  "pos_end": 518,
+  "title": "NM_000089.4(COL1A2):c.1543_1551dup (p.Gly517_Ala518insLeuAlaGly)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 685,
+  "pos_end": 686,
+  "title": "NM_000089.4(COL1A2):c.2038_2055dup (p.Gly685_Pro686insAlaValGlyAlaProGly)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 135,
+  "pos_end": 138,
+  "title": "NM_000089.4(COL1A2):c.402_413del (p.Ala135_Pro138del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 778,
+  "pos_end": 779,
+  "title": "NM_000089.4(COL1A2):c.2330GTG[3] (p.Gly778_Asp779insGly)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 681,
+  "pos_end": 686,
+  "title": "NM_000089.4(COL1A2):c.2042_2059del (p.Val681_Pro686del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 812,
+  "pos_end": 813,
+  "title": "NM_000089.4(COL1A2):c.2427_2435dup (p.Pro812_Ala813insProGlyPro)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "G778del",
+  "pos_start": 778,
+  "pos_end": 778,
+  "title": "NM_000089.4(COL1A2):c.2330GTG[1] (p.Gly778del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 286,
+  "pos_end": 287,
+  "title": "NM_000089.4(COL1A2):c.842_859dup (p.Gly286_Leu287insProArgGlyGluValGly)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "R671del",
+  "pos_start": 671,
+  "pos_end": 671,
+  "title": "NM_000089.4(COL1A2):c.2010_2013delinsG (p.Arg671del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1195,
+  "pos_end": 1199,
+  "title": "NM_000089.4(COL1A2):c.3583_3597del (p.Cys1195_Thr1199del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 320,
+  "pos_end": 325,
+  "title": "NM_000089.4(COL1A2):c.957_974dup (p.Ala320_Gly325dup)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "G406del",
+  "pos_start": 406,
+  "pos_end": 406,
+  "title": "NM_000089.4(COL1A2):c.1216_1218del (p.Gly406del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "E465del",
+  "pos_start": 465,
+  "pos_end": 465,
+  "title": "NM_000089.4(COL1A2):c.1391AAG[1] (p.Glu465del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 270,
+  "pos_end": 273,
+  "title": "NM_000089.4(COL1A2):c.809_820del (p.Val270_Ala273del)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 989,
+  "pos_end": 991,
+  "title": "NM_000089.4(COL1A2):c.2965_2973dup (p.Pro989_Gly991dup)"
+ },
+ {
+  "gene": "COL1A2",
+  "label": "pathogenic",
+  "protein_change": "G283del",
+  "pos_start": 283,
+  "pos_end": 283,
+  "title": "NM_000089.4(COL1A2):c.845GTG[1] (p.Gly283del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1915,
+  "pos_end": 1916,
+  "title": "NM_000138.5(FBN1):c.5743_5748del (p.Arg1915_Cys1916del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1830,
+  "pos_end": 1837,
+  "title": "NM_000138.5(FBN1):c.5488_5511del (p.Ser1830_Pro1837del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 349,
+  "pos_end": 350,
+  "title": "NM_000138.5(FBN1):c.1037_1046dup (p.Leu349_Pro350insTer)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "N1665del",
+  "pos_start": 1665,
+  "pos_end": 1665,
+  "title": "NM_000138.5(FBN1):c.4991ACA[1] (p.Asn1665del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1747,
+  "pos_end": 1750,
+  "title": "NM_000138.5(FBN1):c.5240_5251del (p.Leu1747_Ser1750del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1043,
+  "pos_end": 1049,
+  "title": "NM_000138.5(FBN1):c.3128_3148del (p.Lys1043_Gly1049del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2417,
+  "pos_end": 2420,
+  "title": "NM_000138.5(FBN1):c.7251_7262del (p.Glu2417_Asn2420del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 8,
+  "pos_end": 11,
+  "title": "NM_000138.5(FBN1):c.23_34del (p.Glu8_Leu11del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "F1912del",
+  "pos_start": 1912,
+  "pos_end": 1912,
+  "title": "NM_000138.5(FBN1):c.5734_5736del (p.Phe1912del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "E2248del",
+  "pos_start": 2248,
+  "pos_end": 2248,
+  "title": "NM_000138.5(FBN1):c.6744_6746del (p.Glu2248del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1384,
+  "pos_end": 1385,
+  "title": "NM_000138.5(FBN1):c.4149_4154del (p.Met1384_Gly1385del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1302,
+  "pos_end": 1305,
+  "title": "NM_000138.5(FBN1):c.3904_3915del (p.Ser1302_Cys1305del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "C2365del",
+  "pos_start": 2365,
+  "pos_end": 2365,
+  "title": "NM_000138.5(FBN1):c.7089CTG[1] (p.Cys2365del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1241,
+  "pos_end": 1244,
+  "title": "NM_000138.5(FBN1):c.3721_3732del (p.Glu1241_Asp1244del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 359,
+  "pos_end": 363,
+  "title": "NM_000138.5(FBN1):c.1075_1089del (p.Cys359_Gly363del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1670,
+  "pos_end": 1673,
+  "title": "NM_000138.5(FBN1):c.5009_5020del (p.Tyr1670_Ile1673del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2572,
+  "pos_end": 2577,
+  "title": "NM_000138.5(FBN1):c.7713_7730del (p.Glu2572_Cys2577del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1666,
+  "pos_end": 1669,
+  "title": "NM_000138.5(FBN1):c.4996_5007del (p.Thr1666_Asn1669del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2084,
+  "pos_end": 2085,
+  "title": "NM_000138.5(FBN1):c.6249_6254del (p.Cys2084_Cys2085del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2503,
+  "pos_end": 2504,
+  "title": "NM_000138.5(FBN1):c.7502_7508dup (p.Thr2503_Ile2504insTer)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 828,
+  "pos_end": 833,
+  "title": "NM_000138.5(FBN1):c.2483_2500del (p.Phe828_Ser833del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1835,
+  "pos_end": 1839,
+  "title": "NM_000138.5(FBN1):c.5503_5517del (p.Cys1835_Tyr1839del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2776,
+  "pos_end": 2777,
+  "title": "NM_000138.5(FBN1):c.8312_8327dup (p.Arg2776_Ile2777insGlnTer)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1620,
+  "pos_end": 1622,
+  "title": "NM_000138.5(FBN1):c.4857_4865del (p.Gly1620_Cys1622del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "C617del",
+  "pos_start": 617,
+  "pos_end": 617,
+  "title": "NM_000138.5(FBN1):c.1849_1851del (p.Cys617del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "D2015del",
+  "pos_start": 2015,
+  "pos_end": 2015,
+  "title": "NM_000138.5(FBN1):c.6042TGA[1] (p.Asp2015del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 731,
+  "pos_end": 732,
+  "title": "NM_000138.5(FBN1):c.2173_2192dup (p.Pro731_Asp732insMetAsnValHisTer)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 333,
+  "pos_end": 344,
+  "title": "NM_000138.5(FBN1):c.997_1032del (p.Pro333_Arg344del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2826,
+  "pos_end": 2827,
+  "title": "NM_000138.5(FBN1):c.8477_8478insATAG (p.Thr2826_Tyr2827insTer)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "D1115del",
+  "pos_start": 1115,
+  "pos_end": 1115,
+  "title": "NM_000138.5(FBN1):c.3342TGA[1] (p.Asp1115del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2663,
+  "pos_end": 2668,
+  "title": "NM_000138.5(FBN1):c.7987_8004del (p.Cys2663_Gly2668del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2138,
+  "pos_end": 2147,
+  "title": "NM_000138.5(FBN1):c.6412_6441del (p.Lys2138_Gly2147del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "F1211del",
+  "pos_start": 1211,
+  "pos_end": 1211,
+  "title": "NM_000138.5(FBN1):c.3632_3634del (p.Phe1211del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 835,
+  "pos_end": 838,
+  "title": "NM_000138.5(FBN1):c.2502_2513del (p.Glu835_Leu838del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 68,
+  "pos_end": 68,
+  "title": "NM_000138.5(FBN1):c.201_203dup (p.Cys68dup)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "N615del",
+  "pos_start": 615,
+  "pos_end": 615,
+  "title": "NM_000138.5(FBN1):c.1843_1845del (p.Asn615del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "R1692del",
+  "pos_start": 1692,
+  "pos_end": 1692,
+  "title": "NM_000138.5(FBN1):c.5073AAG[1] (p.Arg1692del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2669,
+  "pos_end": 2673,
+  "title": "NM_000138.5(FBN1):c.8005_8019del (p.Gly2669_Gly2673del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1470,
+  "pos_end": 1470,
+  "title": "NM_000138.5(FBN1):c.4407_4409dup (p.Cys1470dup)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2017,
+  "pos_end": 2019,
+  "title": "NM_000138.5(FBN1):c.6048_6056del (p.Cys2017_Glu2019del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "G2825del",
+  "pos_start": 2825,
+  "pos_end": 2825,
+  "title": "NM_000138.5(FBN1):c.8473_8475del (p.Gly2825del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 386,
+  "pos_end": 389,
+  "title": "NM_000138.5(FBN1):c.1156_1167del (p.Asn386_Cys389del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1418,
+  "pos_end": 1420,
+  "title": "NM_000138.5(FBN1):c.4251_4259del (p.Gly1418_Cys1420del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 2805,
+  "pos_end": 2806,
+  "title": "NM_000138.5(FBN1):c.8412_8417del (p.Lys2805_Ile2806del)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 557,
+  "pos_end": 559,
+  "title": "NM_000138.5(FBN1):c.1669_1677dup (p.Cys557_Ala559dup)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1735,
+  "pos_end": 1735,
+  "title": "NM_000138.5(FBN1):c.5202_5204dup (p.Gln1735dup)"
+ },
+ {
+  "gene": "FBN1",
+  "label": "pathogenic",
+  "protein_change": "",
+  "pos_start": 1692,
+  "pos_end": 1699,
+  "title": "NM_000138.5(FBN1):c.5074_5097del (p.Arg1692_Tyr1699del)"
+ }
+]

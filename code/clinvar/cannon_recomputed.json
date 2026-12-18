@@ -1,0 +1,56 @@
+[
+ {
+  "tool": "CADD",
+  "auroc": 0.8566933103908454,
+  "n": 3961,
+  "kind": "published"
+ },
+ {
+  "tool": "CAPICE",
+  "auroc": 0.9132896136581822,
+  "n": 3955,
+  "kind": "published"
+ },
+ {
+  "tool": "FATHMM-indel",
+  "auroc": 0.9079627329257739,
+  "n": 3931,
+  "kind": "published"
+ },
+ {
+  "tool": "MutPredIndel",
+  "auroc": 0.8117578749805487,
+  "n": 3915,
+  "kind": "published"
+ },
+ {
+  "tool": "MutationTaster2021",
+  "auroc": 0.9656244146662629,
+  "n": 3786,
+  "kind": "published"
+ },
+ {
+  "tool": "PROVEAN",
+  "auroc": 0.9264615476699657,
+  "n": 3615,
+  "kind": "published"
+ },
+ {
+  "tool": "SIFT-indel",
+  "auroc": 0.7133579400577771,
+  "n": 3833,
+  "kind": "published"
+ },
+ {
+  "tool": "VEST-indel",
+  "auroc": 0.9331072963930064,
+  "n": 3882,
+  "kind": "published"
+ },
+ {
+  "tool": "VVP",
+  "auroc": 0.8648941373586634,
+  "n": 3949,
+  "kind": "published"
+ }
+]

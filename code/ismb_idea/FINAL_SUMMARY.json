@@ -1,0 +1,51 @@
+{
+  "methods": {
+    "PoET (published #1)": 0.5168962366343376,
+    "24-model ensemble": 0.5229569999032571,
+    "structure alone": 0.4110296231417223,
+    "ENS + structure (prior)": 0.5492006442067667,
+    "ENS + struct position": 0.5560013709026561,
+    "ENS + position field": 0.560068553413776
+  },
+  "paired": {
+    "24-model ensemble": {
+      "delta": 0.027495897152026105,
+      "p": 0.09232488451497771,
+      "wins": 40,
+      "n": 66
+    },
+    "structure alone": {
+      "delta": 0.012797862100974111,
+      "p": 0.6295927518674087,
+      "wins": 37,
+      "n": 66
+    },
+    "ENS + structure (prior)": {
+      "delta": 0.08366253602388674,
+      "p": 2.9023091391076205e-05,
+      "wins": 48,
+      "n": 66
+    },
+    "ENS + struct position": {
+      "delta": 0.09899833317895873,
+      "p": 1.0754778489106727e-06,
+      "wins": 50,
+      "n": 66
+    },
+    "ENS + position field": {
+      "delta": 0.08975731211711191,
+      "p": 5.225626023398327e-07,
+      "wins": 54,
+      "n": 66
+    }
+  },
+  "rank_corr": {
+    "pos": 0.8173913043478259,
+    "edit": 0.5339130434782609,
+    "cross": 0.44869565217391305
+  },
+  "poet": {
+    "pos_rank": 1,
+    "edit_rank": 21
+  }
+}

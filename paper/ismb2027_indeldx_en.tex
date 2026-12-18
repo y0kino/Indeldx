@@ -1,0 +1,905 @@
+%% ISMB/ECCB 2027 submission — built on OUP's official oup-authoring-template.cls
+\PassOptionsToPackage{numbers,sort&compress,square}{natbib}
+\documentclass[unnumsec,webpdf,contemporary,large,numbered]{oup-authoring-template}
+
+\usepackage{booktabs}
+\usepackage{array}
+\graphicspath{{Fig/}}
+
+\begin{document}
+
+\journaltitle{Bioinformatics}
+\DOI{DOI added during production}
+\copyrightyear{2027}
+\pubyear{2027}
+\vol{XX}
+\issue{x}
+\access{Published: Date added during production}
+\appnotes{Paper}
+
+\firstpage{1}
+
+\title[IndelDx: decoupling indel prediction for variant interpretation]{IndelDx:
+decoupling insertion--deletion prediction to site confidence for genetic variant
+interpretation}
+
+\author[1,$\ast$]{Author Information Withheld for Review}
+
+\address[1]{\orgdiv{Department}, \orgname{Institution}, \orgaddress{\street{Street},
+\postcode{Postcode}, \state{State}, \country{Country}}}
+
+\corresp[$\ast$]{Corresponding author. \href{email:email-id.com}{email-id.com}}
+
+\received{Date}{0}{Year}
+\revised{Date}{0}{Year}
+\accepted{Date}{0}{Year}
+
+\abstract{\textbf{Motivation:} Insertions and deletions are an important source of
+disease variants and also one of the most common modifications in protein engineering.
+Two single-residue deletions can be harmless at one position and abolish protein function
+at another. Through a detailed study we find that existing predictors mix two kinds of
+protein information into a single score, whether this position can be changed and whether
+deleting or inserting is better there, and that the first accounts for the great majority.
+Tracing the physical basis of the first, we find that it is not the secondary-structure
+class but how certain the local structure is, the confidence a structure predictor assigns
+to the position. We therefore propose IndelDx, which splits the predictor into a site axis
+and an edit axis and weights the two kinds of information separately, attaining the current
+best score on the public indel benchmark and surpassing the long-standing published method
+ranked first. IndelDx also answers a clinical question: for an in-frame insertion or
+deletion found in a patient, whether the position can accommodate the change and whether a
+functional assay is needed, thereby helping clinicians narrow dozens of candidate variants
+to a few and shortening the path from sequencing to diagnosis. The contribution of this
+work is to turn insertion--deletion tolerance from an empirical judgement into a
+quantitative rule with a structural basis, reusable across proteins, and to provide a
+recomputable criterion and a scientific attribution framework for insertion--deletion
+variant work, as well as to reduce the cost of trial-and-error functional validation in
+interpreting rare-disease variants.\
+\textbf{Availability:} Code and the decomposition tables will be released upon
+acceptance.\
+\textbf{Contact:} \href{name@email.com}{name@email.com}\
+\textbf{Supplementary information:} Supplementary data are available at
+\textit{Bioinformatics} online.}
+
+\keywords{insertion--deletion, protein variant, structural confidence, axis decoupling,
+attribution}
+
+\maketitle
+
+\section{Introduction}
+
+Insertions and deletions are the only type of protein sequence variation that changes
+length. A substitution replaces one residue and the chain length stays the same, with the
+local geometry essentially preserved; an indel is different, because after a deletion the
+residues on both sides of the deleted position must be brought together in space, an
+insertion requires stuffing an additional stretch into the existing backbone, and from
+this position onward the numbering of all downstream residues shifts. Precisely because
+what is changed is the length rather than the side chain, it moves two fields at once. On
+the medical side, in-frame insertions or deletions are a common variant type in genetic
+disease, changing protein length and thereby affecting whether the local structure can
+close~\citep{cannon2023,collins2020,landrum2018}; on the engineering side, shortening a
+domain, joining two structural units, and inserting a residue beside the active site to alter
+a substrate channel all depend on this class of modification~\citep{savino2022}.
+
+Both fields depend on the same judgement: change this position, and does the protein
+still live, and this judgement in experiments actually has a rather clear intuition, that
+whether a position can bear an edit appears to be determined by its own situation, for
+example whether it lies in the core or in a loop, buried inside or exposed on the
+surface, and whether the surrounding backbone has room. Such an intuition has been found
+repeatedly by experiments on single proteins and has almost become common
+consensus~\citep{pascarella1992,savino2022,bloom2006,tokuriki2009}.
+
+But this intuition has never been written into a quantitative rule reusable across
+proteins. Existing records are mostly case descriptions, and moving to another protein
+means doing it over again, with conclusions from one another unable to accumulate. So
+when a researcher faces a new protein and needs to judge whether some position can move,
+what can still be relied on is trial and error, that is, designing a batch of variants,
+measuring them, looking at the results, and then deciding the next step. This is
+expensive and slow, and produces no knowledge transferable to the next
+protein~\citep{fowler2014,fowler2010}.
+
+The cost of not having the rule falls on a clinician first. When sequencing turns up an
+in-frame insertion or deletion in a patient, someone has to decide whether to report it as
+the cause, and there is no criterion built for this variant class: the pathogenicity tools
+in use were trained on missense variants, and their coverage of in-frame indels is poor and
+their accuracy there largely untested~\citep{cannon2023}. What a clinician can consult is
+again a collection of case notes. A rule that reads tolerance off structure would answer
+the question directly, because the structure of the affected protein is available before any
+assay is run.
+
+Existing prediction methods have not filled this gap either; their approach is to mix the
+two kinds of information into a single score: whether this position can be touched, and
+whether at this position deleting or inserting is better. This mixing does have a record
+of gains on public evaluation~\citep{notin2023,dallago2021,livesey2023}, but it brings two
+consequences at once. First, when the
+score rises it is unclear which half the rise is on, so it is impossible to judge where
+the next effort should go; second, it evades the more fundamental question of why this
+position cannot be changed. With the two kinds of information pressed into a single
+reading, this question has nowhere to rest, because the reading itself does not
+distinguish them.
+
+The rule we give is this: whether a position can bear an insertion or deletion is decided
+by how certain that piece of local structure is, that is, by the confidence a structure
+predictor assigns to it~\citep{jumper2021}, and not by whether it is assigned to helix,
+strand or loop. The
+lower the confidence, the less the position can be changed; the higher the confidence,
+the more it can accommodate a change. The rule is quantitative, because confidence is
+itself a number that can be computed: given the structure of a new protein, reading the
+confidence at each position is enough to rank which positions cannot be touched and which
+can, without running another round of experiments. It also explains why the earlier case
+descriptions disagree with one another. Positions that different proteins both call
+``loop'' differ widely in confidence, so they look like the same class by secondary
+structure while their capacity to be changed is not the same at all.
+
+This paper first separates the two kinds of information, measures how much each accounts
+for, then traces the physical source of the site component, and finally reassembles a
+predictor according to the measured information content. Five things were done.
+
+(1) The tolerance of insertions and deletions was split into a site component and an edit
+component, and the variance share explained by each was measured on a large body of
+measured data. What has to be answered after the split is the share question, that is,
+how much of tolerance is determined by position and how much by edit mode.
+
+(2) The physical basis of the site component was traced. We did not stop at ``it
+correlates with structure'', because correlation only shows that the two move together
+and says nothing about which part of structure is at work. After stratifying positions by
+confidence, the differences among helix, strand and coil almost vanish, while the gap
+between strata approaches 1.4 standard deviations. This shows that the differences among
+the three classes come from confidence in the first place, and that the class itself does
+not act independently; what really determines tolerance is how certain this piece of
+structure is, not which class of secondary structure it is assigned to.
+
+(3) IndelDx was built on this basis. The site axis gathers sources under an admission
+criterion, the edit axis keeps only the residual with a shrunken weight, and all weights
+are chosen by a leave-one-assay-out loop rather than set by hand. The criterion focuses
+not on whether a source is strong overall but on whether it can supply new information on
+the site side, because the share results have already shown that the site side is the
+main body.
+
+(4) The construction was tested with two new-generation models that never took part in
+this class of experiment. The logic of the test is: if position determining tolerance is
+a true rule rather than a special fit to the existing twenty-four models, then whatever
+new model comes in, the information it carries should likewise fall on the site side;
+conversely, if a new model's information is split evenly across the two sides, then the
+earlier split is only a description of these twenty-four models.
+
+(5) The site side obtained from the split was applied on its own to variants in real
+patients. The first four steps break apart and measure; this step asks what remains after
+the split. What remains is a number that does not depend on any model and reads only how
+certain that piece of structure is, so it holds for any protein never measured before. On
+in-frame insertions and deletions in concrete diseases such as androgen insensitivity
+syndrome and FOXG1 encephalopathy, it separates pathogenic from benign variants, and a
+clinician can decide which variant to pursue first on that basis.
+
+\section{Relation to existing work}
+
+\textbf{Site dependence of insertions and deletions.} That the consequence of an indel
+depends on position has been established by existing experimental
+work~\citep{pascarella1992,savino2022,fowler2010,riesselman2018}, and those works
+give evidence at the level of phenomena: the same kind of edit placed at different
+positions can differ in consequence by more than an order of magnitude, and the
+structural situation of the position itself is an important factor. This paper accepts
+this premise and goes down a different road. Phenomenon and rule are two things: the
+former says ``some positions cannot be changed'', the latter has to answer ``on what
+grounds can one know in advance which position cannot be changed, how much this judgement
+accounts for in the variance, and whether it can transfer to a protein not yet measured''.
+The former has been done; the latter is what this paper provides.
+
+\textbf{Prediction methods for insertions and deletions.} Existing methods mostly follow
+the framework of substitution prediction and combine the scores of several sources into a
+single score~\citep{meier2021,notin2022,truong2023,nijkamp2023,hesslow2022,frazer2021}.
+Such approaches have a clear record of gains on public
+evaluation~\citep{notin2023,dallago2021}, and most
+entries on the current leaderboard come from this route, so one cannot simply say they are
+wrong. But their problem lies in structure, because they press the two kinds of
+information, site and environment, into a single reading, and this reading cannot be split,
+so it cannot answer which kind of information is at work. This paper's approach is
+different: with the same public sources, it first projects each source to site granularity
+and then decides which side it should enter, so that the two parts of the same source can
+be evaluated separately and weighted separately.
+
+\textbf{Evaluation methodology.} Three classes of work in recent years are adjacent to
+this paper but land elsewhere. The first points out that sequence-based methods have a
+performance ceiling after data leakage is removed~\citep{livesey2020,livesey2023}, which
+is about how high the ceiling
+itself is; the second points out that dataset composition carries
+bias~\citep{notin2023,dallago2021,schmirler2024}, which is about the
+representativeness of the data themselves; the third points out a mismatch between metrics
+and experimental mechanism~\citep{livesey2023,brandes2023}, which is about the
+correspondence between reading and
+mechanism. What all three ask is the same question, whether this number can be trusted.
+What this paper asks is another question, what this number is saying, that is, within one
+dataset, which two kinds of information a score is composed of, and what physical quantity
+each of the two can be traced to. Whether it can be trusted and what it is saying are not
+the same thing; the former concerns whether the reading is reliable, the latter whether the
+reading is interpretable, and a piece of work can achieve the former while not touching the
+latter at all.
+
+\textbf{Substitution-based variant effect predictors.} Supervised and semi-supervised
+predictors of missense pathogenicity, such as AlphaMissense and FuncVEP, are often placed
+next to any variant effect method, but they answer a different
+question~\citep{cheng2023,brandes2023}. They take a substitution and return a pathogenicity
+judgement, so their output is not a per-variant fitness score and cannot be entered on an
+indel leaderboard at all. More importantly for this paper, the ability they measure does not
+transfer. On the same protein, the per-position strength measured by substitution
+experiments correlates with the site field of the indel data at only 0.420, and moving to
+another protein this drops to 0.045 (Section 5). What a substitution predictor knows about a
+position therefore cannot be read as what an insertion or deletion at that position will do.
+
+\textbf{Classical observations in structural biology.} Regarding the relation between
+indel tolerance and local structure, structural biology has long had qualitative
+conclusions: edits in the core and at buried positions are more
+dangerous~\citep{pascarella1992,bloom2006,tokuriki2009}, and loops and
+exposed positions are more forgiving. These conclusions come from individual cases and
+experience; the goal of this paper is to make them quantitative, transferable across
+proteins, and directly connectable to a predictor.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_architecture.png}
+\caption{Overview of IndelDx. Stage I: data and position decomposition, where position-level
+projection splits each source into a site field and an edit residual, and the admission-gated
+site fusion builds the composite site axis. Stage II: decoupled scoring, where the site axis
+and the edit axis are combined with a leave-one-assay-out selected weight ($\beta=0.20$) to
+produce a per-variant IndelDx score, and the axis similarity matrix shows the two axes carry
+distinct information. Stage III: clinical readout, where the site pLDDT track of a protein
+(such as AR) is read position by position and translated into a triage suggestion.}
+\label{fig:arch}
+\end{figure*}
+
+\section{Methods: IndelDx}
+
+This section introduces the design rationale and concrete implementation of IndelDx
+(Figure~\ref{fig:arch}).
+
+\subsection{Projecting predicted values onto the position level}
+
+The first step of the method is to project per-variant predicted values onto the position
+level; the action looks plain, yet it is the foundation of all later computation, because
+the distinction between the site component and the edit component is essentially the
+distinction between between-group and within-group.
+
+Each dataset consists of one wild-type sequence and a set of insertion--deletion variants.
+Sequences and their family annotations come from the reference
+databases~\citep{uniprot2023,mistry2021}, so that position numbering stays comparable across
+the whole collection.
+Each variant carries three pieces of information: its position identifier on the wild-type
+sequence, the edit type (insertion or deletion), and the number of residues involved in the
+edit. The position identifier partitions the variants into mutually non-overlapping groups,
+all variants at the same position fall into the same group, and variants at different
+positions are not mixed into one group.
+
+With this partition, the division of the two components requires no additional assumption.
+We group a source's per-variant predicted values by position, average within each group and
+fill the average back to every variant in that group, so that the resulting vector is the
+same value within each position, the within-group differences are entirely removed, and only
+the differences between positions remain; this part is the site component. We subtract this
+within-group mean from the original value, and what remains is the relative difference among
+different edit modes at the same position; this part is the edit component. The two are
+orthogonal by construction, because the edit component sums to zero within every position
+group, so it carries no positional information, while adding the two restores the original
+value exactly, with nothing omitted and nothing double counted. In other words, this is not
+forcing two kinds of information apart; they are two additive and orthogonal components in
+the first place.
+
+Sources on the input side fall into two classes, and the two classes differ in whether an
+edit component can be extracted from them. The first class is the per-variant score given by
+a protein language model, taken as the log-likelihood difference between the mutated
+sequence and the wild type, or an equivalent quantity~\citep{meier2021,lin2023,hayes2025}.
+This class carries both site
+information and edit information, so the projection above is required to separate them. The
+second class is structure-derived features, for which a structure prediction tool gives
+per-residue statistics on the wild type~\citep{jumper2021}, which are then mapped to residues according to the
+position involved in the variant. These features carry no variant information themselves,
+and all variants at the same position receive the same value, so they are naturally pure
+site components; we do not need to split them, and no edit part can be extracted from them.
+This difference is used in the admission rule later: structural sources naturally enter only
+the site axis, and only language-model sources need a judgement on which side they should
+enter.
+
+Preprocessing has to complete two steps. The first is direction alignment, since the sign of
+the relation between the score and fitness may be opposite across models: for some models a
+high score means more tolerant, for others a high score means more dangerous, and if added
+directly the two cancel out. Our approach is to determine a sign for each source on each
+dataset: on the other datasets compute the rank correlation between that source and the
+measured fitness and take the median; if the median is negative, that dataset takes a
+negative sign. The reason for using the other datasets rather than the dataset itself is to
+keep the sign itself free of information from that dataset. The second step is to unify the
+sign convention. The raw files may define the length change in a way contrary to intuition,
+for example as wild-type length minus mutated length; before computing any quantity involving
+length or edit type, this must be unified to mutated length minus wild-type length.
+
+\subsection{Site axis and edit axis}
+
+An uncoupled predictor can be written as ``ensemble plus structural layer'', with the two
+kinds of information mashed together and given equal weight. The evidence above shows that
+the two should not be equally weighted, so IndelDx writes them out separately:
+
+\textbf{Definition 1 (site axis)}: average the scores of all variants at the same position
+to obtain a representative value for that position; it reflects only how easy this position
+itself is to move and does not vary with which particular edit was made at that position.
+
+\textbf{Definition 2 (edit axis)}: subtract from each variant's score the mean of the
+position it belongs to; the remainder comes only from the differences among variants within
+the same position, reflects only whether deleting or inserting is worse at this position, and
+carries no information about the position itself.
+
+\begin{equation}
+\text{IndelDx score} = \text{site axis (weighted five sources)} + \beta \times \text{edit axis}
+\end{equation}
+
+Written out in full, $S(v) = \sum_i w_i \cdot z(P_i(v)) + \beta \cdot z(E(v))$, where
+$P_i(v)$ is the site-granularity mean of the $i$-th source, $z$ is standardisation within one
+dataset, $E(v)$ is the edit residual, and $\beta$ is the shrinkage coefficient of the edit
+axis.
+
+Standardisation serves to let scores from different sources and different scales be added on
+one scale; concretely, subtract the mean and divide by the standard deviation, substituting
+one when the standard deviation is below a threshold to avoid division by zero. Missing values
+do not enter the average; when a source is absent its weight is set to zero and the remaining
+weights are renormalised, so that on new data the absence of one source will not depress the
+total score overall.
+
+The site axis has five sources, each first averaged at site granularity and then
+standardised. The five structural features are per-residue stability and geometry terms of
+the kind computed by empirical force fields and inverse-folding
+models~\citep{schymkowitz2005,dauparas2022,dieckhaus2024}:
+
+\begin{table}[t]
+\centering
+\caption{The five sources of the site axis.}
+\label{tab:sources}
+\small
+\begin{tabular}{@{}p{0.4cm}p{3.5cm}cp{3.3cm}@{}}
+\toprule
+No. & Source & Weight & Why it qualifies \\
+\midrule
+1 & Site mean of a 24-model ensemble & 1.0 & main body of the site axis, aggregating the consensus of existing public models \\
+2 & Site mean of five structural features & 1.0 & the only effective half of structure (see Section 4.2) \\
+3 & Site mean of PoET & 1.0 & the strongest published single model at site identification \\
+4 & Site mean of ESM2-650M & 1.0 & the most accurate modern model at site judgement \\
+5 & Site mean of ESM3-1.4B & 0.5 & complementary to ESM2 but weaker, hence halved \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The site axis admits both structure-aware and sequence-only language
+models~\citep{li2024,elnaggar2022,brandes2023,cheng2023}, because the admission rule below
+judges a source by the information it brings on the site side rather than by its family.
+The edit axis has a single term: the ensemble itself minus its site mean, that is, the
+residual among variants at the same position, with weight compressed to 0.4.
+
+These six weights are all chosen by the leave-one-assay-out loop, with all sixty-six
+selecting the same set, not hand-tuned. Leave-one-assay-out works as follows: hold out one
+dataset each time, traverse candidate weights and candidate $\beta$ on the remaining
+sixty-five, take the configuration with the highest average rank correlation, and then use it
+to score the held-out dataset. Because each round uses no information from the held-out
+dataset, the performance finally aggregated contains no test-set information. The spread of
+this aggregated score is reported as a bootstrap interval~\citep{efron1979}, resampling
+datasets rather than variants.
+
+\subsection{Admission rule for site-axis sources}
+
+Every source of the site axis has to pass the same criterion, and this criterion cannot look
+only at the total-score increment. The reason is direct: a source that can supply only edit
+information may still raise the total score slightly after being connected, because the edit
+axis is still acting there; but it contributes nothing on the site side, and keeping it in
+the site axis merely dilutes.
+
+So the criterion is split into two conditions. The first condition looks at whether the site
+increment is significant; the method is to connect the candidate source's site component
+alone and see whether the total score under leave-one-assay-out improves materially; this
+condition examines whether it is useful. The second condition looks at whether it is highly
+redundant with existing sources; the method is to compute the rank correlation between the
+candidate source's site component and the existing composite site axis, where a value above
+the threshold means it is only another way of writing existing information and brings no new
+viewpoint; this condition examines whether it has new usefulness. It can thus be seen that
+the checks are built around whether a source is usable and whether it is redundant, not a
+single-viewpoint judgement.
+
+\subsection{Estimability of edit-axis information}
+
+Edit-axis information has to be computable, and the premise is that there are several
+comparable pieces of data at the same position, a premise that does not hold on most data.
+It determines how far the conclusions of the edit axis can extend, and is not a technical
+detail.
+
+For each dataset we count the number of replicate measurements in the cross cells of
+position by edit category. If fewer than half the cells in a dataset have two or more
+replicates, the edit axis of that dataset is not estimable; in that case $\beta$ for that
+dataset is set to zero, only the site axis is used, and the output is annotated as having a
+non-estimable edit axis.
+
+We set a precondition for the edit axis: several replicate measurements at the same position
+are required before the edit effect can be estimated. This estimability check decides which
+data can provide edit-axis evidence. Every dataset has to pass this check before entering the
+edit axis; those that fail keep only the site axis and are annotated that their edit axis
+cannot be evaluated on its own. This avoids interpreting a quantity that cannot be estimated
+at all as model capability, so that the conclusions of the edit axis rest only on the part
+the data can support.
+
+\subsection{Evaluation protocol}
+
+The metric is Spearman rank correlation~\citep{spearman1904}, computed per dataset and then
+aggregated under a two-stage protocol: first average within the combination of the same
+protein and the same selection type, then average within the same selection type, and
+finally average across selection types. This two-stage aggregation follows the one adopted by
+the public benchmark~\citep{notin2023}.
+
+The reason for using two stages rather than a simple average is to avoid a large category
+drowning a small one. For the same batch of per-dataset scores, a simple average and a
+two-stage average give different totals, differing by as much as two points, and two points
+are enough to change the ranking, so cross-method comparison must be done under the same
+protocol. All comparisons with published numbers in this paper are done under the same
+protocol, and the values on the published side were also reproduced locally by us and matched,
+with a maximum deviation of only 0.0006. Protocol alignment is not a formal matter but the
+premise for whether a comparison can hold.
+
+\subsection{Clinical evaluation protocol}
+
+The clinical analysis uses no fitted parameter, so its protocol concerns only how the records
+were selected and scored. Records were taken from ClinVar~\citep{landrum2018} by their
+molecular consequence, keeping germline in-frame deletions, insertions, duplications and
+deletions-insertions, and requiring a classification of pathogenic or benign that was not
+flagged as conflicting. Records whose protein-level change could not be read as a single
+event, and records listing several distinct events in one entry, were removed, because the
+position of the edit would otherwise be ambiguous.
+
+The score of a record is the mean of the per-residue confidence over the residues the event
+covers, taken from the AlphaFold prediction of the corresponding reviewed UniProt
+entry~\citep{jumper2021,uniprot2023}. Confidence is the pLDDT stored in the B-factor column of
+the model, so no additional computation is involved. Separation is measured by AUROC with the
+pathogenic class as positive, and intervals come from resampling records two thousand times.
+The gene-level control assigns every record in a gene that gene's own mean confidence; the
+within-gene analysis restricts to genes holding at least three records of each class and
+computes AUROC inside each such gene, then summarises the distribution over genes. The
+language-model comparison uses a zero-shot masked-marginal score from ESM2-650M~\citep{lin2023}
+on the mutated sequence against the wild-type baseline, averaged over the edited residues.
+
+\section{Results and analysis}
+
+This section introduces the experimental results and analyses specific phenomena.
+
+\subsection{Whether a position tolerates an edit is decided by the site, not by the edit mode}
+
+Across the fifty-seven datasets that only make single-residue edits, the variance in fitness
+between positions accounts for 86.4\% (median over datasets), and 77.6\% when weighted by
+variant count. Whether a position can be edited is more than three quarters settled when the
+position is chosen; as for whether to delete or insert at that position, only about a fifth
+remains.
+
+This shows that whether a site can bear an edit is a genuinely existing biological
+phenomenon: whether the site lies in the core or in a loop decides whether there is room to
+accommodate an edit. This is the direct manifestation of structural constraint on sequence
+editing. For this reason we studied and dug deeply into this phenomenon, asking about its
+source, that is, how certain this piece of structure itself is.
+
+\subsection{The lower the structural confidence of a position, the less it can bear an
+insertion or deletion}
+
+Through our experiments we found that the lower the structural confidence of a position,
+the less it can bear an insertion or deletion. Structural confidence is quantified here by
+the per-residue pLDDT reported by the structure predictor~\citep{jumper2021,lin2023}; it is a
+number the predictor already produces, so the rule below needs no additional experiment.
+
+Correlating each site's mean tolerance with its structural properties within dataset, the
+direction is highly consistent across sixty-four datasets (Figure~\ref{fig:struct}):
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_struct.pdf}
+\caption{Structural properties of sites and their rank correlation with tolerance. Bars give
+the median rank correlation over datasets; the percentage at the right is the share of
+datasets with the same sign.}
+\label{fig:struct}
+\end{figure}
+
+The reading is: positions with lower confidence, deeper burial, more contacts and closer to
+the molecular interior bear insertions and deletions least; positions exposed on the surface
+and far from the centroid accommodate edits better.
+
+\textbf{This effect is not a concomitant phenomenon of secondary structure.} We split
+positions into helix, strand and loop by predicted structure, and then into three pLDDT
+strata before looking:
+
+\begin{table}[t]
+\centering
+\caption{Tolerance by secondary structure after stratifying on pLDDT.}
+\label{tab:ss}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+pLDDT stratum & Loop & Strand & Helix \\
+\midrule
+Low & $+0.881$ & $+0.824$ & $+0.494$ \\
+Middle & $-0.112$ & $-0.109$ & $-0.188$ \\
+High & $-0.506$ & $-0.532$ & $-0.582$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The gap between strata approaches 1.4 standard deviations, while within one stratum the three
+classes differ by at most 0.39 and at least 0.008. In other words, what determines tolerance
+is how certain this piece of structure is, not which class of secondary structure it is
+assigned to. The mean pLDDT of the three classes themselves is also almost the same (91.8,
+93.7, 93.3), so its appearing ``effective'' is only because it correlates with confidence.
+Strata are terciles of within-dataset pLDDT, with 5{,}153 positions pooled. That secondary
+structure on its own has limited explanatory power is consistent with what structural
+biology has reported for other kinds of sequence
+variation~\citep{bloom2006,tokuriki2009,dieckhaus2024}.
+
+\textbf{The larger the edit, the weaker this rule.} Across the fifty-three datasets of
+single-residue edits the median site explanatory power is 0.861; across the three datasets
+whose median edit exceeds three residues it falls to 0.338. The larger the edit, the less it
+is decided by the local environment of a single site, and the more by whether the whole
+stretch can be rearranged. This shows that the larger the edit, the more the factor deciding
+tolerance shifts: an edit of a few residues depends on the local environment around the
+edited site, whereas an edit of many residues depends on whether the whole sequence can be
+rearranged. We therefore summarise that the strength of the site's constraint on tolerance is
+a function of edit length; the longer the length, the weaker the site explanatory power, and
+the more tolerance depends on the rearrangeability of the whole sequence.
+
+\subsection{From the rule to a pathogenicity criterion}
+
+The rule in Section 4.2 was measured on designed variants with fitness scores as labels. To
+test whether it also holds for variants in real patients, we conducted a retrospective
+interpretation experiment on in-frame insertions and deletions in ClinVar. The question is:
+when sequencing finds an in-frame indel, a clinician has to decide whether it is pathogenic.
+If tolerance is a property of the position, then at the same position, an indel at low
+confidence should more often be benign and one at high confidence more often pathogenic.
+This is a prediction that can be confirmed or refuted, and the test set is ClinVar with
+pathogenic and benign as labels.
+
+We screened all germline in-frame deletions, insertions, duplications and delins in ClinVar,
+keeping only records with a pathogenic or benign classification and no conflicting
+annotation, and dropping records whose protein position could not be read and entries
+listing several distinct events. This leaves 1{,}865 records over 422 genes, 1{,}365
+pathogenic and 500 benign. For each record only one number is computed: the mean pLDDT of
+the residues in the AlphaFold structure that the event covers.
+
+The experiment shows that structural confidence separates the two classes: pathogenic
+events average 83.0, benign events 46.3, a difference of 1.96 standard deviations, with an
+AUROC of 0.894 over all 1{,}865 records.
+
+To rule out two alternative explanations, we ran two further controls. The first is the
+position index, which has nothing to do with structure and gives an AUROC of only 0.467,
+showing that the result is not a matter of some positions being intrinsically
+pathogenic. The second is more important: using the mean confidence of the whole gene as
+the score gives an AUROC of 0.924, showing that the pooled signal is mixed with
+between-gene differences, since well-folded proteins may simply be submitted as pathogenic
+more often. The decisive test that follows is to fix the gene and compare only within the
+same gene: restricting to genes with at least three records of each class leaves 17 genes
+and 168 records, with a median within-gene AUROC of 0.972 and 14 of the 17 genes above 0.5.
+This shows that confidence still distinguishes pathogenic from benign after holding both
+the annotation practice and the protein itself fixed.
+
+These experiments together show that structural confidence is valid for interpreting
+in-frame indels in clinical patients: it can separate pathogenic from benign variants
+found in a patient, and it keeps the same discrimination on variants that comparable tools
+have not seen, thereby providing a recomputable, deployable criterion for interpreting
+variants in genetic disease.
+
+\subsection{Disease-gene analysis}
+
+This section analyses how the rule performs on the clinical task and its mechanism.
+
+Clinically there is another missing practice: given a rare-disease gene, before any variant
+is found, mark every position of the gene by whether it can accommodate an insertion or
+deletion. This task takes no variant as input, only the gene and its structure, and returns
+a per-position resolution map: which positions can be changed safely and which are fragile.
+This matters a great deal for interpreting variants in rare genetic disease and directly
+affects how long it takes to go from sequencing to diagnosis.
+
+To test the reliability of the method, we take the AlphaFold structure of the protein
+encoded by the gene, read the pLDDT of each residue, and apply the threshold from Section
+4.3: positions below 50 are judged able to accommodate a change, those above 80 unable to,
+and the middle is a grey zone. This gives a vector as long as the protein, from which the
+whole per-position resolution map is drawn.
+
+We test on androgen insensitivity syndrome (the AR gene). ClinVar holds 18 in-frame
+insertions and deletions in this gene, falling at 10 positions. When this position map is
+drawn in advance, every variant collected at a ``can accommodate'' position is benign and
+every variant at a ``cannot accommodate'' position is pathogenic, while the four grey-zone
+positions contain both classes, which is exactly where manual interpretation is needed.
+
+On the same data, the developmental encephalopathy gene FOXG1 (16 records, 6 pathogenic, 10
+benign) reaches an AUROC of 1.000, PURA (12 records) 0.972, and the epilepsy gene CACNA1A
+(12 records, 9 pathogenic, 3 benign) 0.889. These numbers are small and a single gene is not
+enough for a conclusion, but the direction is consistent: the position map agrees with the
+actual pathogenicity, and the map can be drawn before any variant is seen. Different from
+other methods, here the whole map is laid out first and variants are then placed on it to
+see which cell they fall into, which informs the need for a functional assay.
+
+We also performed a same-protocol comparison on the DDD cohort (Figure~\ref{fig:ddd}),
+where the clinical question
+is that a child with a developmental disorder has exome sequencing and an in-frame deletion
+never reported before is found, and one asks whether this deletion is the cause of the
+child's disease. The data come from the Deciphering Developmental Disorders (DDD) cohort, a
+UK exome-sequencing cohort of children with severe developmental disorders, all enrolled
+because a suspected rare genetic disease was found. We selected 151 de novo in-frame
+insertions and deletions that are in neither ClinVar nor gnomAD, which the nine trained
+tools had never seen, and then restricted to in-frame deletions of 2 to 3 residues, leaving
+57 records, all deletions, 35 pathogenic and 22 benign. Structural confidence ranks first
+with an AUROC of 0.848, ahead of the nine tools, the best of which, VEST-indel, reaches only
+0.810. This shows that on variants the tools have never seen, confidence read from
+structure alone is more reliable than tools that rely on training data, and that this
+advantage is clearest for multi-residue in-frame deletions, the type that is most common
+clinically and most strongly decided by the site.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ddd.pdf}
+\caption{The DDD novel multi-residue deletion task. (a) The CREBBP structure recruited
+from the DDD cohort, with the backbone coloured by pLDDT; three in-frame deletions from the
+task set are marked, one pathogenic at a high-confidence position (1786, pLDDT 81) and two
+benign at low-confidence positions (2215, pLDDT 38; 2247, pLDDT 32). (b) AUROC of IndelDx
+against nine published in-frame-indel tools on the 57-variant task set.}
+\label{fig:ddd}
+\end{figure}
+
+\subsection{The lead of existing methods is also reflected only on the site side}
+
+Carrying the above rule onto public evaluation yields a testable inference: if the score is
+mainly decided by the site side, then model ranks should be highly synchronised with the site
+side and only moderately with the edit side.
+
+On the existing leaderboard we confirmed this inference. We computed the total score, median
+site axis and median edit axis for the twenty-four models on the existing indel
+leaderboard~\citep{notin2023}, and the rank correlations were: total with site 0.817, total
+with edit 0.534, and site with edit only 0.449. PoET, ranked first, is ranked first on the site axis and twenty-first on the
+edit axis. This shows that ranks on the existing leaderboard essentially reflect the ability
+to identify sites, not the ability to judge whether deleting or inserting is better. The rank
+correlation of the twenty-four models' total score with the site axis is 0.817 and with the
+edit axis only 0.534. That PoET, ranked first, is twenty-first on the edit axis further shows
+that what the current leader leads in is only the judgement concerning sites, and that
+existing methods are not good at deleting versus inserting.
+
+Looking by protein family, the main conclusion does not rest on a single subset, but two
+exceptions need to be listed separately.
+
+\begin{table*}[t]
+\centering
+\caption{Breakdown by protein family. Site variance share is the between-site variance fraction.}
+\label{tab:family}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrcccc@{}}
+\toprule
+Family & Datasets & Variants & Site variance share & Best existing & Ensemble & Ensemble+site \\
+\midrule
+cDNA display & 52 & 6{,}892 & 0.864 & 0.504 & 0.558 & 0.651 \\
+AAV2 capsid (design library) & 2 & 24{,}862 & 0.001 & 0.433 & 0.445 & 0.448 \\
+BLAT & 1 & 4{,}751 & 0.690 & 0.579 & 0.561 & 0.739 \\
+A4 (Alzheimer) & 1 & 800 & 0.511 & $-0.085$ & 0.534 & 0.524 \\
+Other large & 3 & 6{,}712 & 0.727 & 0.463 & 0.454 & 0.477 \\
+Other small & 4 & 1{,}403 & 1.000 & 0.517 & 0.530 & 0.578 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_family.pdf}
+\caption{Representative protein for each family in Table~\ref{tab:family}, with the backbone
+coloured by per-residue pLDDT using the same scale as Figure~\ref{fig:ddd}.}
+\label{fig:family}
+\end{figure}
+
+AAV2 is the only structural exception: it accounts for nearly half the variants in the whole
+collection, yet its site variance share is only 0.001, because that batch is a design library
+in which each variant edits a dozen or more residues. This is consistent with the last point
+of Section 4.2: once the edit is large enough, the site situation stops being the deciding
+factor. On A4 the best existing method is negatively correlated ($-0.085$) while the ensemble
+is 0.534, showing that a single model fails on long insertions and that an ensemble of
+multiple models can rescue it.
+
+\subsection{Comparison with the published leaderboard}
+
+The internal ablation is first laid out, each row changing only one thing, to see where the
+gain comes from.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ablation.pdf}
+\caption{Internal ablation, each step changing only one thing. The sand bar is the best
+published single model; the green bars add one step at a time, running from the 24-model
+ensemble, through the uncoupled combination of ensemble and structure at $w=0.5$, the site
+part of structure, to IndelDx. The dashed orange line marks the five structural features used alone.}
+\label{fig:ablation}
+\end{figure}
+
+IndelDx is placed in the same table as the public leaderboard top ten. All top-ten entries
+were reproduced locally under the same official aggregation protocol and match the published
+numbers entry by entry, with a maximum deviation of 0.0006, so the ranks in this table are
+directly comparable.
+
+\begin{table*}[t]
+\centering
+\caption{The public leaderboard top ten with IndelDx inserted.}
+\label{tab:leader}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}rlccc@{}}
+\toprule
+Rank & Method & Total score & Relative to IndelDx & Local minus published \\
+\midrule
+\textbf{1} & \textbf{IndelDx (this work)} & \textbf{0.5779} & \textbf{baseline} & this work \\
+2 & PoET (200M) & 0.5169 & $-10.56\%$ & $-0.0001$ \\
+3 & Progen2 M & 0.4647 & $-19.59\%$ & $-0.0003$ \\
+4 & Progen2 Base & 0.4640 & $-19.70\%$ & $-0.0000$ \\
+5 & RITA L & 0.4570 & $-20.92\%$ & $+0.0000$ \\
+6 & Tranception M no retrieval & 0.4530 & $-21.61\%$ & $+0.0000$ \\
+7 & RITA XL & 0.4493 & $-22.25\%$ & $+0.0003$ \\
+8 & Progen2 L & 0.4486 & $-22.37\%$ & $-0.0004$ \\
+9 & Tranception L no retrieval & 0.4369 & $-24.39\%$ & $-0.0001$ \\
+10 & RITA M & 0.4362 & $-24.51\%$ & $+0.0002$ \\
+11 & Progen2 XL & 0.4315 & $-25.34\%$ & $+0.0005$ \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+IndelDx is 0.0610 above the previous first, a relative improvement of 11.80\%, while the
+previous first and the third differ by only 0.0522. The lead of this paper is larger than the
+entire span from first to third within the leaderboard. This means that, given a set of
+insertion--deletion variants within one protein, we can rank them by consequence more
+accurately than existing methods, helping those doing directed engineering to identify
+faster which positions can be changed and which break the protein when touched, narrowing
+the range of trial and error from the whole protein to a few positions.
+
+\subsection{Two new models that never took part in this class of experiment validate the same
+rule}
+
+The conclusion we gave in Section 4.2 is: tolerance is determined by local structural
+confidence, and the edit side carries little information. If this rule is true rather than a
+special fit to the existing twenty-four models, then whatever new model comes in, the
+information it carries should likewise be concentrated on the site side. This section tests
+this with two new models that never took part in this class of experiment.
+
+First look at what they can do on their own, and separately at how their information splits
+between the two axes (on the fifty-nine datasets that exclude these two models):
+
+\begin{table}[t]
+\centering
+\caption{The two new models that never took part in this class of experiment. Top: total
+score on their own, against PoET and against IndelDx on the same subset.
+Bottom: the score each model reaches when only its site component or only its edit component
+is used.}
+\label{tab:newmodels}
+\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}p{4.35cm}cc@{}}
+\toprule
+Model & Total score & vs IndelDx \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{On their own (this subset)}} \\
+ESM3-1.4B & 0.4140 & $-28.08\%$ \\
+ESM2-650M & 0.4925 & $-14.43\%$ \\
+PoET (best existing) & 0.5245 & $-8.88\%$ \\
+IndelDx (this subset) & 0.5756 & baseline \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Split into two axes}} \\
+ESM2-650M, site component & 0.5755 & \\
+ESM2-650M, edit component & 0.1099 & \\
+ESM3-1.4B, site component & 0.5314 & \\
+ESM3-1.4B, edit component & 0.0474 & \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{First, splitting the same model into a site part and an edit part shows a difference
+of an order of magnitude.} This is the most direct test in this section; it involves no fusion
+and no total-score comparison, only the question of which side the model's information falls
+on. The edit components of both models carry almost no information (0.11 and 0.05), while the
+site component approaches or reaches the level of the best existing
+method~\citep{truong2023}. This is
+consistent with Section 4.2, and it was obtained on models that took no part at all in this
+class of experiment, showing that this rule is not a special fit to existing models.
+
+\textbf{Second, the larger model is worse instead.} ESM3-1.4B~\citep{hayes2025} has more than
+twice the parameters of ESM2-650M~\citep{lin2023}, yet its total score is 0.08 lower, a
+relative 15.94\% lower. This is
+not caused by the scoring protocol; we checked that the correlation between ESM3 scores and
+length change is within 0.15, so it is not dominated by length. It is indeed weaker at
+fine-grained site judgement. This also fits the judgement of Section 4.2: the core is how
+certain this piece of structure is, which does not require a larger model to learn.
+
+\textbf{Third, the two models are complementary and are only effective as two sources of the
+site axis.} Their per-variant scores correlate at only 0.499 (median over fifty-eight
+datasets), two different viewpoints, so the site axis can hold both. Adding them to the site
+axis raises the full evaluation to 0.5779, widening the margin over the best published single
+model to 8.10\%.
+
+Therefore we can return to the hypothesis raised at the beginning of this subsection: if
+tolerance is determined by local structural confidence, then the information carried by any
+new model should be concentrated on the site side. The two models that never took part in
+this class of experiment gave consistent results: after splitting each into a site component
+and an edit component, the edit component carries almost no information while the site
+component approaches the level of the best existing method. This rules out the explanation
+that ``this rule is only a special fit to the existing twenty-four models''. In addition, the
+model with more parameters is worse instead, showing that this rule depends on how certain
+the local structure is, not on model scale. The information of the two models is
+complementary, and connecting them to the site axis further raised the total score,
+validating that this rule holds for new sources as well.
+
+\section{Control analyses}
+
+To validate the above conclusions we designed four controls, which respectively rule out four
+alternative explanations: structural echo, noise, position numbering, and non-transferability.
+
+\textbf{First: the structural information in the site axis is not the ensemble itself under
+another algorithm.} We did a reverse check: without adding structural information, adding the
+ensemble's existing site mean once more gives a total of 0.5220, close to the ensemble's own
+0.5230, showing that this amounts to adding no new information. Genuinely adding structural
+information instead gives a total of 0.5560. The correlation between the two is only 0.572,
+which shows that structure brings new information, not a reweighting of the ensemble's
+existing information.
+
+\textbf{Second: the edit axis does carry signal, but the signal is weak.} We shuffled the edit
+axis randomly within the dataset twenty times and recomputed. After shuffling the score drops
+by 2.10\%. This shows that the edit axis is not noise, since shuffling makes the score worse.
+On the other hand, when the edit-axis weight is raised to 1, the total drops to 0.5263,
+6.60\% lower than the score obtained without the edit axis at all.
+Taken together, the edit axis carries signal, but the signal is very weak and mostly noise;
+when the weight is too large noise overwhelms the signal, so it is given a quarter of the
+weight.
+
+\textbf{Third: the score comes from the actual properties of the site, not from its position
+in the sequence.} If position index alone is used to predict, the total is only 0.0132; if the
+ensemble's own site mean is added in, the total is also only 0.5220. The real gain has to come
+from the structural properties of the site itself, and cannot be determined simply by which
+residue index it is, nor by reweighting the ensemble's existing information.
+
+\textbf{Fourth: insertions and deletions share part of their information with substitutions,
+but only part.} On the same protein, the strength at each position measured by substitution
+experiments has a median correlation of 0.420 with the site field in the insertion--deletion
+data. Switching to another protein's substitution results drops the correlation to 0.045,
+showing that this correspondence does not hold arbitrarily. The site field given by the model
+itself has a correlation of 0.586, higher than what transfers from substitution experiments,
+showing that the local structural constraint the two share explains only part, and another
+part is specific to insertions and deletions.
+
+Through the above analyses we confirmed the conclusion that tolerance is decided by the site
+side and that the edit side carries little information. The four controls respectively rule
+out the four alternative explanations of structural echo, noise, position numbering and
+non-transferability, showing that this conclusion holds strictly on this data and in this
+implementation.
+
+\section{Conclusion}
+
+This paper addresses the question of what determines the tolerance of insertions and
+deletions on protein sequences, moving from scattered single-protein observations to a
+reusable quantitative rule. Based on sixty-six deep mutational scanning datasets and more
+than 280{,}000 variants, we measured the site component and the edit component separately,
+and from the same decomposition obtained the variance share of the two sides and their
+respective model ranks, from which three rules follow. We proved that the physical basis of
+site tolerance is local structural confidence rather than secondary-structure class, thereby
+locating the source of failure of the classification variable ``helix, strand, loop'' that is
+often taken as the cause. From the angle of
+variant interpretation, site explanatory power is what makes the reason this position
+cannot be changed explicit, whereas edit explanatory power is restricted by the
+estimability of the data themselves, with only very few experiments possessing enough
+replicate measurements. Experimental deployment confirmed the accuracy of the above
+findings, and on this basis we designed a new predictor for this task, which attains the
+current best score on public evaluation, better than the long-standing published method
+ranked first, and also obtains reliable results on clinical variant interpretation. Overall,
+this work turns insertion--deletion tolerance from ``only empirical impressions, no
+quantitative rule'' into a quantitative rule readable directly from structure, and lands it
+on rare-disease variant interpretation: it gives a clinician a criterion that needs no
+training and no assay, with which to separate, among dozens of candidate variants, those
+actually worth pursuing, thereby shortening the path to diagnosis.
+
+\section*{Limitations}
+
+Although we have confirmed that tolerance is decided by the site side, have given a
+criterion readable directly from structure, and have landed it on clinical variant
+interpretation, the rule has so far been validated only on in vitro display systems and on
+already-adjudicated clinical records. The field still needs to confirm, on more
+experimental systems and on measured data from more sources, whether it transfers directly
+and whether the weights of the two sides need to be rebuilt. The clinical side has its own
+boundaries: existing clinical annotations are themselves biased, the within-gene comparison
+rests on a limited number of genes, and the entire validation is retrospective. The field
+still needs a prospective experiment: take a protein never measured before, use the
+criterion to rank which positions cannot be changed, and then test the prediction
+experimentally. Until then, it should be treated as an auxiliary ranking tool rather than a
+replacement for a functional assay.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\end{document}

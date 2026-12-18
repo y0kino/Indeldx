@@ -1,0 +1,19 @@
+records with both pLDDT and ESM2: 256
+pathogenic 185   benign 71
+
+pLDDT   AUROC 0.938  95% CI [0.903, 0.967]
+ESM2    AUROC 0.832  95% CI [0.776, 0.881]
+gene-mean pLDDT (confound) AUROC 0.924
+position index (control)    AUROC 0.467
+
+Spearman(pLDDT, ESM2) = 0.542
+pLDDT + ESM2 equal weight AUROC 0.941  95% CI [0.903, 0.971]
+
+within-gene (genes with >=3 of each class):
+
+pathogenic rate by pLDDT bin:
+    0- 50  n=  68  pathogenic 23.5%
+   50- 70  n=  21  pathogenic 42.9%
+   70- 80  n=  13  pathogenic 84.6%
+   80- 90  n=  34  pathogenic 88.2%
+   90-100  n= 120  pathogenic 99.2%

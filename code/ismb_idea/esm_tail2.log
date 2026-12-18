@@ -1,0 +1,18 @@
+D:\arxiv_llm_db\bio_survey_2026\_ismb_idea\_esm2_pkg\esm\pretrained.py:70: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model_data = torch.load(str(model_location), map_location="cpu")
+D:\arxiv_llm_db\bio_survey_2026\_ismb_idea\_esm2_pkg\esm\pretrained.py:74: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  regression_data = torch.load(regression_location, map_location="cpu")
+[34] P53_HUMAN_Kotler_2018_indels                 L=393 n=  341 rho=0.589 (86s)
+[35] PIN1_HUMAN_Tsuboyama_2023_1I6C_indels        L=39 n=  106 rho=0.506 (88s)
+[36] PITX2_HUMAN_Tsuboyama_2023_2L7M_indels       L=52 n=  117 rho=0.370 (89s)
+[37] PKN1_HUMAN_Tsuboyama_2023_1URF_indels        L=71 n=  187 rho=0.705 (92s)
+[38] POLG_PESV_Tsuboyama_2023_2MXD_indels         L=53 n=  149 rho=0.570 (95s)
+[39] PR40A_HUMAN_Tsuboyama_2023_1UZC_indels       L=63 n=  168 rho=0.641 (99s)
+[40] PSAE_PICP2_Tsuboyama_2023_1PSE_indels        L=68 n=  175 rho=0.790 (102s)
+[41] PTEN_HUMAN_Mighell_2018_indels               L=403 n=  314 rho=0.639 (697s)
+[42] Q8EG35_SHEON_Campbell_2022_indels            L=333 n=  331 rho=0.571 (895s)
+[43] RAD_ANTMA_Tsuboyama_2023_2CJJ_indels         L=54 n=   97 rho=0.412 (901s)
+[44] RCD1_ARATH_Tsuboyama_2023_5OAO_indels        L=57 n=  124 rho=0.627 (906s)
+[45] RD23A_HUMAN_Tsuboyama_2023_1IFY_indels       L=44 n=  120 rho=0.708 (912s)
+[46] RPC1_BP434_Tsuboyama_2023_1R69_indels        L=61 n=  164 rho=0.275 (918s)
+[47] RS15_GEOSE_Tsuboyama_2023_1A32_indels        L=63 n=  176 rho=0.301 (930s)
